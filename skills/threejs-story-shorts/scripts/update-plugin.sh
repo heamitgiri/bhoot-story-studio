@@ -9,7 +9,7 @@ git pull --ff-only origin main
 if [ -f "$ROOT/plugin.json" ]; then
   DST="${HOME}/.gemini/config/plugins/bhoot-story-studio"
   mkdir -p "$DST"
-  rsync -a --delete --exclude '.git' --exclude 'videos' --exclude 'node_modules' --exclude 'out' "$ROOT/" "$DST/"
+  rsync -a --delete --exclude '.git' --exclude 'videos' --exclude 'node_modules' --exclude 'fonts' --exclude 'out' --exclude 'vo' --exclude 'sfx' --exclude 'music' "$ROOT/" "$DST/"
   echo "Synced updated plugin -> $DST"
 fi
 echo "UPDATE COMPLETE. Reload Antigravity if open."

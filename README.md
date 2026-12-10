@@ -15,11 +15,11 @@ Ek folder, ek plugin. Ye Windows PC par Antigravity IDE me (aur Gemini CLI / Mac
 
 > Key kabhi bhi Antigravity ke chat me paste mat karna. Agent ko key ki zaroorat nahi padti; scripts file se khud padh lete hain.
 
-## 1B. Team Auto-Update via GitHub (no manual zip!)
-- **Owner (Mac):** Plugin update karne ke baad bas `bash work/publish_plugin.sh "update message"` chalayein (`GitHub` par `git push` ho jayega).
-- **Employees (Windows PC):**
-  1. Ek baar GitHub private repo clone karein: `git clone https://github.com/heamitgiri/bhoot-story-studio.git C:\BhootPlugin` aur `INSTALL-ANTIGRAVITY-PLUGIN.bat` + `SETUP-WINDOWS.bat` chalayein.
-  2. Roz latest update ke liye bas **`UPDATE-PLUGIN.bat`** par **double-click** karein — yeh `git pull` + plugin refresh kar dega bina aapki `.ai33_key` ko chhede.
+## 1B. Team Auto-Update via GitHub + Antigravity Chat Box
+- **Owner (Mac):** Plugin update karne ke baad bas `bash work/publish_plugin.sh "update message"` chalayein (`GitHub` par push ho jayega).
+- **Employees (Antigravity Chat Box se sab automatic):**
+  1. **Day-1 First Setup (Ek Baar):** Naya employee Antigravity chat mein `https://github.com/heamitgiri/bhoot-story-studio.git` clone karke `INSTALL-ANTIGRAVITY-PLUGIN.bat` + `SETUP-WINDOWS.bat` + pehla video project banwayega (`studio-setup`).
+  2. **Roz Update Lene Ke Liye:** Jab bhi owner bole *"update aa gaya hai"*, employee Antigravity chat box mein bas likhega: **`git se plugin update le lo`** (`studio-update` skill khud `git pull` + plugin refresh + optional project engine sync kar degi, bina `.ai33_key` ya `node_modules` ko chhede!).
 
 ## 2. Antigravity me chalana
 1. Antigravity kholo -> **Open Folder** -> ye `bhoot-story-studio` folder chuno.
