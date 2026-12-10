@@ -18,7 +18,7 @@ Ek folder, ek plugin. Ye Windows PC par Antigravity IDE me (aur Gemini CLI / Mac
 ## 1B. Team Auto-Update via GitHub (no manual zip!)
 - **Owner (Mac):** Plugin update karne ke baad bas `bash work/publish_plugin.sh "update message"` chalayein (`GitHub` par `git push` ho jayega).
 - **Employees (Windows PC):**
-  1. Ek baar GitHub private repo clone karein (`git clone https://github.com/<USER>/bhoot-story-studio.git C:\BhootPlugin`) aur `INSTALL-ANTIGRAVITY-PLUGIN.bat` + `SETUP-WINDOWS.bat` chalayein.
+  1. Ek baar GitHub private repo clone karein: `git clone https://github.com/heamitgiri/bhoot-story-studio.git C:\BhootPlugin` aur `INSTALL-ANTIGRAVITY-PLUGIN.bat` + `SETUP-WINDOWS.bat` chalayein.
   2. Roz latest update ke liye bas **`UPDATE-PLUGIN.bat`** par **double-click** karein — yeh `git pull` + plugin refresh kar dega bina aapki `.ai33_key` ko chhede.
 
 ## 2. Antigravity me chalana
