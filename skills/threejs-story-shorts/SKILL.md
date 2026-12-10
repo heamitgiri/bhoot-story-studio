@@ -553,6 +553,11 @@ Modeled on the user's 2D rig swap sheet (`M/B/P`, `smile`, `F/V`, `U/oo`, `E/ee`
   - **`macro_prop_cutaway` / `interior_noir` (~20%):** Tight prop/hand reveal or dimly lit room opening.
   - **`3d_drone_biome` (~10%, max 1 in 3 videos):** Multi-biome 3D diorama only when no drone intro ran in the last 2 videos.
 
+### 4z-u. MALE LIP-SYNC CLEARANCE, SPINNING-WHEEL BAZAAR LIFE & REF-RICH ENVIRONMENTS (`bust.js`, `motion.js`, `crowd.js`, `region-environment`, user 10 Dec 2026)
+- **Male Lip-Sync Visibility (`motion.js` + `bust.js`):** Active `react` tokens (`sassy`, `smug`, `amused`, `eerie`) must NEVER push closed `'smile'`/`'smirk'` when `amp >= 0.10`, and phoneme tokens (`A/E/O/U/FV/talk`) always push LAST in `faceActExpr()`. Inside `drawMouth`, any open shape on a mustached character lifts the mustache upward and clips bristles cleanly above teeth/jaw opening so male mouths visibly open on EVERY spoken syllable.
+- **Spinning-Wheel Carts & Cycles Across Multiple Scenes (`crowd.js`):** Carts (`addCart`) and bicycles (`addCycle`) NEVER bake static wheels — wheels spin on centered sprites locked physically to travel delta (`rotation.z = -(x - x0) / (r * sc)`). Long videos schedule varied exterior traffic/extras across scenes (milkman cycle, sabzi/mithai cart, passing villagers, kids) instead of a lone cart in a single beat.
+- **Reference-Rich Environments:** Add masonry courses, plaster wear, verandah earthen/brass pots, charpai/cycle/clothesline details, gravel road edges, threshold rangoli/lantern pools, and overhanging foreground tree boughs straight from photo refs (`region-environment`).
+
 ### 4u. FACE FRESHNESS GATE (user, 7 Dec 2026: "dresses acha, but zyada tar same type face bana rahe ho - different story, different freshness")
 Cause found: every cast used the default eyes/nose/lips/brows (and the eye lid lines ignored eyeW/eyeH, so eye tweaks never showed).
 Only clothes changed between stories. Now:

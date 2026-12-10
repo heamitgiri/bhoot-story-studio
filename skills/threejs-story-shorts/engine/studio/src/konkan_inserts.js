@@ -41,22 +41,9 @@ export function drawKonkanCart(g) {
     g.fillStyle = i % 2 ? '#ffb928' : '#e6511c';
     g.beginPath(); g.arc(0.35 + i * 0.3, 0.44 + 0.05 * Math.sin(i), 0.07, 0, TAU); g.fill();
   }
-  // Handle bar at right
+  // Handle bar at right (wheels are now drawn & rolled dynamically by crowd.addCart!)
   g.strokeStyle = '#4c2614'; g.lineWidth = 0.06;
   g.beginPath(); g.moveTo(2.9, 1.52); g.lineTo(3.15, 1.38); g.stroke();
-  // Spoked wooden wheels
-  for (const wx of [0.78, 2.32]) {
-    g.fillStyle = '#522c18'; g.beginPath(); g.arc(wx, 2.02, 0.44, 0, TAU); g.fill();
-    g.strokeStyle = INK; g.lineWidth = 0.045; g.stroke();
-    g.fillStyle = '#a86438'; g.beginPath(); g.arc(wx, 2.02, 0.33, 0, TAU); g.fill(); g.stroke();
-    g.strokeStyle = '#462210'; g.lineWidth = 0.035;
-    for (let k = 0; k < 4; k++) {
-      const a = (k / 4) * Math.PI;
-      g.beginPath(); g.moveTo(wx - Math.cos(a) * 0.33, 2.02 - Math.sin(a) * 0.33);
-      g.lineTo(wx + Math.cos(a) * 0.33, 2.02 + Math.sin(a) * 0.33); g.stroke();
-    }
-    g.fillStyle = '#d89a38'; g.beginPath(); g.arc(wx, 2.02, 0.08, 0, TAU); g.fill(); g.stroke();
-  }
 }
 
 export function drawKalavaInsert(g, u, W, H) {

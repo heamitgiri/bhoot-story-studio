@@ -182,8 +182,24 @@ function konkanHouse(g, x, y, w, h, { lit = false, open = false, wedding = true 
     for (let ry = y - h - 0.72; ry < y - h + 0.1; ry += 0.13) so(g, g => { g.moveTo(x - 0.4, ry); g.lineTo(x + w + 0.4, ry); }, 0.010, 'rgba(20,8,4,0.38)');
     for (let rx = x - 0.25; rx < x + w + 0.35; rx += 0.22) so(g, g => { g.moveTo(rx, y - h - 0.84); g.lineTo(rx - 0.08, y - h + 0.12); }, 0.008, 'rgba(20,8,4,0.32)');
   });
-  // Shadow wall side
+  // Shadow wall side + lived-in Konkan verandah props (brass/clay water pots, parked rustic cycle wheel, drying cloth line)
   g.fillStyle = wallS; P(g, g => { g.rect(x + w * 0.78, y - h + 0.04, w * 0.20, h * 0.68); }); g.fill();
+  // Earthen matka + brass kalash sitting on left jambha plinth corner
+  fs(g, g => g.ellipse(x + 0.38, y - h * 0.28 - 0.14, 0.14, 0.15, 0, 0, TAU), T.dark ? '#482a20' : '#a84e32', 0.014);
+  fs(g, g => g.ellipse(x + 0.38, y - h * 0.28 - 0.29, 0.07, 0.03, 0, 0, TAU), T.dark ? '#5a3628' : '#b85c3a', 0.012);
+  fs(g, g => g.ellipse(x + 0.60, y - h * 0.28 - 0.10, 0.095, 0.10, 0, 0, TAU), T.dark ? '#6a5220' : '#d6a036', 0.012);
+  // Subtle threshold rangoli dots on front bottom step
+  if (wedding) {
+    for (let i = -2; i <= 2; i++) fs(g, g => g.arc(dx + i * 0.09, y + 0.08, 0.018, 0, TAU), i % 2 ? '#e85038' : '#f4eedc', 0);
+  }
+  // Parked village bicycle & stacked wicker tokri basket along right wall outside step clear-zone
+  const cy = y - 0.02, cx0 = x + w * 0.85, cx1 = cx0 + 0.56;
+  for (const bx of [cx0, cx1]) {
+    so(g, g => g.arc(bx, cy - 0.18, 0.18, 0, TAU), 0.024, T.dark ? '#18181c' : '#2e343d');
+    for (let k = 0; k < 4; k++) { const a = k * Math.PI / 4; so(g, g => { g.moveTo(bx - Math.cos(a) * 0.16, cy - 0.18 - Math.sin(a) * 0.16); g.lineTo(bx + Math.cos(a) * 0.16, cy - 0.18 + Math.sin(a) * 0.16); }, 0.008, 'rgba(180,190,200,0.45)'); }
+  }
+  so(g, g => { g.moveTo(cx0, cy - 0.18); g.lineTo(cx0 + 0.24, cy - 0.42); g.lineTo(cx1 - 0.08, cy - 0.42); g.lineTo(cx0 + 0.26, cy - 0.18); g.closePath(); }, 0.024, T.dark ? '#1b3b30' : '#25604d');
+  so(g, g => { g.moveTo(cx1 - 0.10, cy - 0.50); g.lineTo(cx1, cy - 0.18); }, 0.022, '#22242a');
 }
 
 // ---------------- Hero Ancient Peepal Tree + Circular Chabutara Par + Sacred Red Kalava Thread (r13) ----------------

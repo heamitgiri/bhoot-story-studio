@@ -9,6 +9,10 @@ Rules: `STUDIO/references/full-skill.md` sections 4r (pipeline), 4q/4p/4o (feel 
 1. **Refs**: `python STUDIO/scripts/refpull.py refs/<region> "<region> village" "<region> village house" "<region> pond/river/field" ...`. Look at every sheet. Refs are for study only: never trace or ship them.
 2. **Style card** `STUDIO/data/regions/<region>.md`: land + light, roof and wall types, trees, water, props, people's things, DON'Ts, horror cues, AND chosen `layout_archetype`. Reuse a card only if changing its spatial camera/stage layout for the new story.
 3. **Plate**: one composed 16x9 (or multi-set courtyard/interior + outdoor) plate in its own file with times (`din`, `bikel`, `raat`), the 6 feel rules (depth fade, leading line, one light, a framing element...) and 6-8 must-have elements from the card arranged in the NEW `layout_archetype` (never house-left + tree-mid + small-shrine-right again!).
+3B. **Reference Richness Pass (`4z-u` — never flat or empty!):** From your photo refs, add lived-in surface details & authentic village props (never blocking doorways/walkways):
+    - Individual masonry courses/mortar lines + subtle plaster wear + roof-tile course lines/moss/ridge caps;
+    - Real everyday props from refs (earthen *matka*/brass pots on verandah edge, parked bicycle or wooden *charpai* cot beside wall, clothesline drying saree/gamchha, threshold *rangoli*/*alpona* + warm door spill light, road gravel pebbles & broken grass edge tufts);
+    - Foreground framing depth (overhanging corner tree branch/leaves top-left/top-right casting soft depth) and distant ridge atmospheric haze.
 4. **Stage**: a `<REGION>_STAGE` with personH calibrated on the plate's own doors, shots (wide = EMPTY, plus medium/close framings), a ground shape, a water shape, and clear zones (walkway, door...) wired with `o.mark()` + `clearZoneQC`.
 5. **Live mode**: `draw<Region>(g, { live: true })` leaves out everything that moves. Add a parts drawer + a LIVE spec (water shape, animals, smoke source, near plant to sway, sky band) and wire `ambient()`.
    With no water, use other life: goats, cloth in the wind, a bullock tail, falling leaves.

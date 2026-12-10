@@ -312,6 +312,8 @@ function drawMouth(g, c, e) {
   const Lp = kitOf(c).Lp, my = 1.75, w = (c.mouthW ?? 0.15) * (Lp.w || 1), lip = c.lip || '#8a4a3a', lipD = c.lipD || '#5a2a22', uK = Lp.up || 1, lK = Lp.low || 1;
   const m = e.mouth || 'neutral', M = (d = 0) => Q ? FX() + 0.015 + d * (d >= 0 ? 0.62 : 0.96) : CX + d;
   for (const s of [-1, 1]) strokeOnly(g, g => { g.moveTo(M(s * 0.025), my - 0.13); g.lineTo(M(s * 0.03), my - 0.05); }, LW * 0.4, c.skinDeep);
+  const isTalkingOpen = ['open', 'scream', 'call', 'laugh', 'A', 'E', 'O', 'U', 'sad_open'].includes(m);
+  const jawLift = c.mustache && isTalkingOpen ? 0.18 : 0;
   if (m === 'neutral' || m === 'tight') {
     for (const s of [-1, 1]) strokeOnly(g, g => { g.moveTo(M(s * w * 1.0), my - 0.015); g.quadraticCurveTo(M(s * w * 1.12), my + 0.005, M(s * w * 1.05), my + 0.03); }, LW * 0.45, c.skinDeep);
     fillStroke(g, g => { g.moveTo(M(-w), my); g.quadraticCurveTo(M(-w * 0.5), my - 0.045 * uK, M(0), my - 0.02 * uK); g.quadraticCurveTo(M(w * 0.5), my - 0.045 * uK, M(w), my); g.quadraticCurveTo(M(0), my + 0.01, M(-w), my); }, lipD, LW * 0.4);
@@ -321,7 +323,7 @@ function drawMouth(g, c, e) {
     g.fillStyle = 'rgba(255,230,220,0.25)'; P(g, g => g.ellipse(M(-0.05), my - 0.025, 0.025, 0.007, 0, 0, TAU)); g.fill();
     g.fillStyle = c.skinShade; P(g, g => g.ellipse(M(0), my + 0.095, 0.055, 0.018, 0, 0, TAU)); g.fill();
   } else if (m === 'open' || m === 'scream' || m === 'call') {
-    const h = m === 'scream' ? 0.17 : (m === 'call' ? 0.11 : 0.075), ww = m === 'scream' ? w * 0.85 : w * 0.8;
+    const h = (m === 'scream' ? 0.17 : (m === 'call' ? 0.115 : 0.085)) * (1 + jawLift), ww = m === 'scream' ? w * 0.85 : w * 0.84;
     const mo = g => { g.moveTo(M(-ww), my); g.bezierCurveTo(M(-ww * 0.6), my - 0.04, M(ww * 0.6), my - 0.04, M(ww), my); g.bezierCurveTo(M(ww * 0.8), my + h, M(-ww * 0.8), my + h, M(-ww), my); };
     fillStroke(g, mo, '#2a0e0c', LW);
     clipTo(g, mo, () => { g.fillStyle = '#efe6dc'; g.fillRect(M(-ww) - 0.02, my - 0.05, ww * 2.2, 0.05 + 0.025); g.fillStyle = '#9a3a3a'; P(g, g => g.ellipse(M(0), my + h, ww * 0.55, h * 0.35, 0, 0, TAU)); g.fill(); });
@@ -348,7 +350,7 @@ function drawMouth(g, c, e) {
     for (const s of [-1, 1]) strokeOnly(g, g => { g.moveTo(M(s * w * 1.25), my - 0.08); g.quadraticCurveTo(M(s * w * 1.4), my - 0.02, M(s * w * 1.25), my + 0.04); }, LW * 0.6, c.skinDeep);
   } else if (m === 'A' || m === 'E' || m === 'sad_open') { // Preston-Blair / 2D rig lip-sync vowels: crisp upper teeth, tongue arc, expressive jaw
     const isE = m === 'E', isSad = m === 'sad_open';
-    const ww = w * (isE ? 1.12 : 0.96), h = isE ? 0.105 : (isSad ? 0.115 : 0.145), yTop = isSad ? my + 0.015 : my - 0.015;
+    const ww = w * (isE ? 1.12 : 0.98), h = (isE ? 0.115 : (isSad ? 0.12 : 0.155)) * (1 + jawLift), yTop = isSad ? my + 0.018 : (c.mustache ? my - 0.002 : my - 0.015);
     const mo = isSad
       ? (g => { g.moveTo(M(-ww), yTop + 0.05); g.quadraticCurveTo(M(0), yTop - 0.055, M(ww), yTop + 0.05); g.quadraticCurveTo(M(0), yTop + h + 0.01, M(-ww), yTop + 0.05); })
       : (g => { g.moveTo(M(-ww), yTop); g.quadraticCurveTo(M(0), yTop + 0.018, M(ww), yTop); g.bezierCurveTo(M(ww * 0.88), yTop + h * 1.15, M(-ww * 0.88), yTop + h * 1.15, M(-ww), yTop); });
@@ -376,14 +378,21 @@ function drawMouth(g, c, e) {
     fillStroke(g, mo, '#2a0e0c', LW); strokeOnly(g, mo, LW * 1.4, lipD);
   }
   if (c.mustache) {
-    const mu = g => { g.moveTo(M(0), my - 0.085); g.bezierCurveTo(M(0.08), my - 0.11, M(0.17), my - 0.09, M(0.21), my - 0.005); g.bezierCurveTo(M(0.15), my - 0.035, M(0.08), my - 0.03, M(0), my - 0.035);
-      g.bezierCurveTo(M(-0.08), my - 0.03, M(-0.15), my - 0.035, M(-0.21), my - 0.005); g.bezierCurveTo(M(-0.17), my - 0.09, M(-0.08), my - 0.11, M(0), my - 0.085); g.closePath(); };
+    const liftY = isTalkingOpen ? 0.028 : 0;
+    const myM = my - liftY;
+    const mu = g => { g.moveTo(M(0), myM - 0.085); g.bezierCurveTo(M(0.08), myM - 0.11, M(0.17), myM - 0.09, M(0.21), myM - 0.008); g.bezierCurveTo(M(0.15), myM - 0.032, M(0.08), myM - 0.028, M(0), myM - 0.032);
+      g.bezierCurveTo(M(-0.08), myM - 0.028, M(-0.15), myM - 0.032, M(-0.21), myM - 0.008); g.bezierCurveTo(M(-0.17), myM - 0.09, M(-0.08), myM - 0.11, M(0), myM - 0.085); g.closePath(); };
     const MS = { thin: [1.0, 0.45, 0], thick: [1.1, 1.35, 0], walrus: [1.15, 1.7, 0.035], handlebar: [1.35, 0.9, -0.02] }[c.mustacheStyle] || [1, 1, 0];
-    g.save(); g.translate(M(0), my - 0.06); g.scale(MS[0], MS[1]); g.translate(-M(0), -(my - 0.06) - MS[2]);
+    const dropClamp = isTalkingOpen ? Math.min(MS[2], 0.005) : MS[2];
+    const syScale = isTalkingOpen ? MS[1] * 0.85 : MS[1];
+    g.save();
+    if (isTalkingOpen) { g.beginPath(); g.rect(M(-0.5), my - 0.35, 1.0, 0.345); g.clip(); } // keep open teeth/jaw clear below mustache
+    g.save(); g.translate(M(0), myM - 0.06); g.scale(MS[0], syScale); g.translate(-M(0), -(myM - 0.06) - dropClamp);
     fillStroke(g, mu, c.mustache, LW * 0.6);
-    if (c.mustacheStyle === 'handlebar') for (const s of [-1, 1]) strokeOnly(g, g => { g.moveTo(M(s * 0.2), my - 0.01); g.quadraticCurveTo(M(s * 0.27), my - 0.02, M(s * 0.26), my - 0.08); }, LW * 1.6, c.mustache);
-    clipTo(g, mu, () => { const R = rng(77); for (let i = 0; i < 70; i++) { const u = (R() - 0.5) * 0.44; strokeOnly(g, g => { g.moveTo(M(u * 0.6), my - 0.115); g.lineTo(M(u * 1.05), my + 0.0); }, LW * 0.35, R() < 0.5 ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.35)'); } });
-    g.restore(); const R2 = rng(78); g.strokeStyle = c.mustache; for (let i = 0; i < 26; i++) { const u = (R2() - 0.5) * 0.4, x = M(u), y = my - 0.03 + Math.abs(u) * 0.12; g.lineWidth = LW * 0.5; P(g, g => { g.moveTo(x, y - 0.02); g.lineTo(x + u * 0.12, y + 0.02 + R2() * 0.015); }); g.stroke(); }
+    if (c.mustacheStyle === 'handlebar') for (const s of [-1, 1]) strokeOnly(g, g => { g.moveTo(M(s * 0.2), myM - 0.01); g.quadraticCurveTo(M(s * 0.27), myM - 0.02, M(s * 0.26), myM - 0.08); }, LW * 1.6, c.mustache);
+    clipTo(g, mu, () => { const R = rng(77); for (let i = 0; i < 70; i++) { const u = (R() - 0.5) * 0.44; strokeOnly(g, g => { g.moveTo(M(u * 0.6), myM - 0.115); g.lineTo(M(u * 1.05), myM - 0.005); }, LW * 0.35, R() < 0.5 ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.35)'); } });
+    g.restore(); const R2 = rng(78); g.strokeStyle = c.mustache; for (let i = 0; i < 26; i++) { const u = (R2() - 0.5) * 0.4, x = M(u), y = myM - 0.03 + Math.abs(u) * (isTalkingOpen ? 0.05 : 0.12); g.lineWidth = LW * 0.5; P(g, g => { g.moveTo(x, y - 0.02); g.lineTo(x + u * 0.12, y + 0.018 + R2() * 0.012); }); g.stroke(); }
+    g.restore();
   }
 }
 function drawSweat(g, e) {

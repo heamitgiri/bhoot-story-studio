@@ -2,11 +2,18 @@
 
 Source: frame + cut analysis of a 10M-sub 2D cartoon long video (1.18M views in 1 day, 18:42), see `ref_natia747_data.md` for the raw data. Translated here into rules for OUR original horror / story videos. Use this when planning (PLAN.md), when writing each part's script.json, and as a QC pass on every part.
 
-## 1. Opening formula (first 20 s decide everything)
-1. 0-3 s: HOOK image = the strongest image of the story (scary face, impossible photo, the twist object). No logo first in a new channel; if the user wants an ident, keep it ≤3 s and the same every video.
-2. 3-8 s: establishing WIDE of the main place (high angle or a slow push), so the viewer knows "where".
-3. ≤15 s: the first spoken line says the premise/promise (what is wrong, what we will find out).
-4. Then cut to faces: one close-up per line.
+## 1. Opening & World Craft (rotate style per `randomize_story.py`)
+1. Rotate `intro_mode` & `opening_type`: never repeat `"establishing drone -> Dadi warns"` across videos (use cold-dialogue mid-action, macro prop clue, `2d_scenic_drift` birds+clouds, or interior sound).
+2. Establish place & personal stakes quickly so the viewer cares about the hero within 20–30 s.
+3. Keep shots crisp and dynamic: median ~2.2 s, mix `wide` + `medium` + `ots` + `cu` + `ecu` + `insertCutaway`.
+
+## 2B. Multi-Scene Street Life & Spinning-Wheel Props (`crowd.js`)
+Never put just ONE street cart in ONE opening scene and leave the rest of a 10–15 min long video dead!
+- Schedule recurring background life in EVERY exterior act via `ambientCrowd(s, STAGE, [...])`:
+  - **Morning/Day scenes:** milkman/postman pushing `crowd.addCycle(...)` with physically spinning wire-spoked bicycle wheels (`rotation.z = -dx/(r*sc)`), villagers walking with baskets (`pujaThali` / `pot`), kids chasing/peeking.
+  - **Bazaar/Festival scenes:** vendor pushing `crowd.addCart(...)` (`laddu`, `sabzi`, `chai` cart with spinning brass/wood spoked wheels), multiple queued buyers reacting in the background.
+  - **Dusk/Night scenes:** villager hurrying home with lantern, shuttering verandah, before clearing cleanly for the tense ghost confrontation so extras never overlap hero silhouettes.
+- Wheel Rule: Wheels MUST ALWAYS spin cleanly locked to horizontal travel distance (`crowd.addCart` / `crowd.addCycle`) — NEVER bake static wheels into a moving cart sprite!
 
 ## 2. Shot rhythm (measured)
 - Base: ~18-20 cuts/min → median shot ~2.2 s, 90% of shots under ~5 s, almost nothing over 8 s.
@@ -44,7 +51,8 @@ Source: frame + cut analysis of a 10M-sub 2D cartoon long video (1.18M views in 
 - [ ] Shot lengths: median 2-3 s, no shot > 8 s unless planned as a dread hold (write which).
 - [ ] Every line has a speaker shot; every scare/reveal has a reaction shot.
 - [ ] Every shot has motion (blink/eyes/head/camera); no frozen frames.
-- [ ] Story prop visible or inserted in each scene.
+- [ ] Story prop visible or inserted in each scene, and background crowd/carts (`crowd.js` spinning-wheel carts/cycles) active across multiple exterior acts (never 1 lone cart in 1 shot!).
+- [ ] Male talking check: mustache lifts cleanly on open vowels (`A/E/O/talk`) so jaw & teeth visibly move on every line.
 - [ ] Energy changes at least every 2-3 min (montage/mood plate between dialogue blocks).
 - [ ] Angle matches emotion (low = fear, high = alone/establish).
 - [ ] Sound: bed everywhere, stings on reveals, silence before the big hit, -14 LUFS.

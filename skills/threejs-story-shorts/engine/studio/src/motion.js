@@ -192,14 +192,9 @@ export function lipSyncExpr(baseExpr, talking, t = 0, seed = 0) {
 export function faceActExpr(baseExpr, { talking = false, listening = false, gaze = null, react = null, t = 0, seed = 0 } = {}) {
   const mods = [];
   const ph = hash(seed + 17) * 5;
-  // 1) Lip sync from speech amplitude
-  const amp = typeof talking === 'number' ? talking : (talking ? 0.45 + 0.45 * Math.sin(t * 14.5 + seed * 3.1) * Math.cos(t * 5.7 + seed) : 0);
-  if (amp >= 0.14 && !/\+(A|E|O|U|FV|sad_open|talk)/.test(baseExpr)) {
-    const idx = Math.floor(t * 11 + hash(Math.floor(t * 8) + seed) * 5);
-    const vowel = amp >= 0.62 ? ['A', 'talk', 'A', 'O'][idx % 4] : amp >= 0.34 ? ['E', 'O', 'E', 'U'][idx % 4] : ['FV', 'U', 'E'][idx % 3];
-    mods.push(vowel);
-  }
-  // 2) Natural 2-stage eye blinks (half-lid ease -> closed -> half-lid ease) every 2.7..3.8s
+  const amp = typeof talking === 'number' ? talking : (talking ? 0.55 + 0.35 * Math.sin(t * 14.5 + seed * 3.1) * Math.cos(t * 5.7 + seed) : 0);
+  const isSpeaking = amp >= 0.10;
+  // 1) Natural 2-stage eye blinks (half-lid ease -> closed -> half-lid ease) every 2.7..3.8s
   const noBlink = /^(terror|scared|shock|fear|gasp|closed)$/.test(baseExpr.split('+')[0]);
   const blinkCyc = 2.7 + hash(seed + 5) * 1.1;
   const bt = (t + ph) % blinkCyc;
@@ -207,20 +202,20 @@ export function faceActExpr(baseExpr, { talking = false, listening = false, gaze
     if (bt > 0.45 && bt < 0.56) mods.push('closed');
     else if ((bt >= 0.415 && bt <= 0.45) || (bt >= 0.56 && bt <= 0.60)) mods.push('halfBlink');
   }
-  // 3) Eyebrow beats on vocal emphasis & emotions
-  if (amp >= 0.14) {
-    if (amp >= 0.78) mods.push('bUp2');
-    else if (amp >= 0.52 || Math.sin(t * 5.2 + ph) > 0.45) mods.push('bUp');
+  // 2) Eyebrow beats on vocal emphasis & emotions
+  if (isSpeaking) {
+    if (amp >= 0.72) mods.push('bUp2');
+    else if (amp >= 0.44 || Math.sin(t * 5.2 + ph) > 0.35) mods.push('bUp');
     if (/^(worry|sad|warn|scared|terror|fear)$/.test(baseExpr.split('+')[0]) && Math.cos(t * 3.6 + ph) > 0.1) mods.push('bIn');
   } else if (listening && Math.sin(t * 1.9 + ph) > 0.62) {
     mods.push('bUp');
   }
-  // 4) Listener/speaker micro-reactions & eye glances
+  // 3) Listener/speaker micro-reactions (never emit closed smile/smirk while actively speaking!)
   if (react === 'doubt') mods.push('browAsym', 'skew', 'squint');
-  else if (react === 'smug') mods.push('browAsym', 'smirk');
-  else if (react === 'sassy') mods.push('browAsym', 'bUp', 'smile');
-  else if (react === 'eerie') mods.push('browAsym', 'squint', 'smirk');
-  else if (react === 'amused') mods.push('bUp', 'smile');
+  else if (react === 'smug') { mods.push('browAsym'); if (!isSpeaking) mods.push('smirk'); }
+  else if (react === 'sassy') { mods.push('browAsym', 'bUp'); if (!isSpeaking) mods.push('smile'); }
+  else if (react === 'eerie') { mods.push('browAsym', 'squint'); if (!isSpeaking) mods.push('smirk'); }
+  else if (react === 'amused') { mods.push('bUp'); if (!isSpeaking) mods.push('smile'); }
   else if (react === 'alarm') mods.push('bUp2', 'wide', 'pupilSmall');
   else if (react === 'panic') mods.push('bIn', 'wide', 'pupilSmall', 'sweat', 'wobble');
   else if (react === 'plead') mods.push('bIn', 'bUp');
@@ -230,6 +225,12 @@ export function faceActExpr(baseExpr, { talking = false, listening = false, gaze
     else if (gs < -0.45) mods.push('lxs');
   } else if (gaze && /^(L|R|D|U|lxs|rxs)$/.test(gaze)) {
     mods.push(gaze);
+  }
+  // 4) Push lip-sync phoneme LAST so active speakers' mouths are never overwritten by reaction tokens!
+  if (isSpeaking && !/\+(A|E|O|U|FV|sad_open|talk)/.test(baseExpr)) {
+    const idx = Math.floor(t * 11 + hash(Math.floor(t * 8) + seed) * 5);
+    const vowel = amp >= 0.45 ? ['A', 'talk', 'A', 'O'][idx % 4] : amp >= 0.22 ? ['E', 'O', 'E', 'A'][idx % 4] : ['FV', 'U', 'E'][idx % 3];
+    mods.push(vowel);
   }
   return mods.length ? `${baseExpr}+${mods.join('+')}` : baseExpr;
 }
