@@ -1,0 +1,20 @@
+{
+ "title": "",
+ "entity": "name from ghost-atlas.md",
+ "region": "state / area (dialect used)",
+ "settings": ["main location", "second location"],
+ "cast": ["names, all new"],
+ "cast_looks": ["one line per character: age, clothes colours, signature item"],
+ "intro_mode": "none_cold_open | 2d_scenic_drift | macro_prop_cutaway | interior_noir | 3d_drone_biome",
+ "intro_visual": "2d-scenic-birds-clouds | 2d-misty-ghat-drift | street-dolly | prop-macro | interior-lamp | crowd-chaos | shadow-silhouette | drone_hills | drone_desert | drone_plains | drone_coastal",
+ "structure": "linear | frame story | two timelines | backwards | unreliable narrator | investigation | comedy-horror | survival night",
+ "plot_engine": "mystery-investigation | rescue-mission | bargain-or-debt | mistaken-identity | race-against-dawn | found-evidence | comedic-misunderstanding",
+ "opening_type": "cold-dialogue-mid-action | 2d-sky-birds-clouds-pan | macro-prop-clue | crowded-market-chase | dark-interior-sound | scream-then-rewind | aerial-drone-dive",
+ "ending_type": "bittersweet-farewell | mystery-unmasked | comedic-relief-win | morning-calm-realization | tragic-irony | protector-reunion | cliffhanger-sting",
+ "layout_archetype": "diagonal-bazaar-street | stepped-ghat-waterfront | mountain-terrace-slope | interior-courtyard-verandah | desert-dune-haveli | railway-crossing-mist | forest-shrine-trail",
+ "hook": "mid-action dilemma | strange discovery | unexplained disappearance | ominous bargain | scream then rewind",
+ "twist": "protector-not-threat | rule is a lie | narrator is the ghost | victim chose it | ghost is a person | time loop | cure is the curse",
+ "palette": "",
+ "rule": "optional cultural belief/premise (NOT required to be a 'mat jaana' warning!)",
+ "human_choices": ["why this entity", "why this region and setting", "why this randomized intro_mode, plot_engine & ending", "what makes a new viewer click", "what is personal / specific"]
+}

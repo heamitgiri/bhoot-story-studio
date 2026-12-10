@@ -1,0 +1,6 @@
+{
+  "name": "story-studio-project",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "0.170.0", "puppeteer-core": "26.0.0" }
+}

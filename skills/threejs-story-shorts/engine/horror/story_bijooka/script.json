@@ -1,0 +1,239 @@
+{
+ "title": "Khet Ka Bijooka",
+ "voices": {
+  "narr": "elevenlabs_gQHiMda6xlYavjPRcMYU",
+  "dadi": "elevenlabs_wSMP2ehaozb5I36yi8vg",
+  "ghost": "elevenlabs_F4AXgTwG8nWPB9dcXaTh"
+ },
+ "lines": [
+  {
+   "hi": "अगर किसी खेत में बिजूका दिखे,",
+   "caps": [
+    "AGAR KISI *KHET* MEIN",
+    "*BIJOOKA* DIKHE,"
+   ],
+   "shots": {
+    "0": "hook_scare"
+   }
+  },
+  {
+   "hi": "तो उसकी आँखों में मत देखना।",
+   "caps": [
+    "TOH USKI *AANKHON* MEIN",
+    "MAT DEKHNA."
+   ],
+   "shots": {
+    "0": "scare_eyes"
+   },
+   "pause": 0.5
+  },
+  {
+   "hi": "शहर से लौटे भोला ने, अपने खेत में, एक नया बिजूका खड़ा किया।",
+   "caps": [
+    "SHEHAR SE LAUTE *BHOLA* NE,",
+    "APNE *KHET* MEIN,",
+    "EK NAYA *BIJOOKA*",
+    "KHADA KIYA."
+   ],
+   "shots": {
+    "0": "bhola_day",
+    "2": "field_day"
+   }
+  },
+  {
+   "hi": "दादी ने देखा, तो काँप गईं।",
+   "caps": [
+    "*DADI* NE DEKHA,",
+    "TOH *KAANP* GAYI."
+   ],
+   "shots": {
+    "0": "dadi_shock"
+   }
+  },
+  {
+   "hi": "बिजूके का चेहरा मत बनाना बेटा... चेहरा मिलते ही, वो देखने लगता है।",
+   "caps": [
+    "\"BIJOOKE KA *CHEHRA*",
+    "MAT BANANA BETA...",
+    "CHEHRA MILTE HI,",
+    "VO *DEKHNE* LAGTA HAI.\""
+   ],
+   "shots": {
+    "0": "dadi_warn"
+   },
+   "voice": "dadi"
+  },
+  {
+   "hi": "भोला हँसा। उसी रात, उसने कोयले से, बिजूके पर दो आँखें, और एक मुस्कान बना दी।",
+   "caps": [
+    "BHOLA *HANSA*.",
+    "USI RAAT,",
+    "USNE *KOYLE* SE,",
+    "BIJOOKE PAR DO *AANKHEN*,",
+    "AUR EK *MUSKAAN* BANA DI."
+   ],
+   "shots": {
+    "0": "bhola_laugh",
+    "1": "paint_face"
+   }
+  },
+  {
+   "hi": "पहली रात, खेत से किसी के चलने की आवाज़ आई।",
+   "caps": [
+    "*PEHLI RAAT*,",
+    "KHET SE KISI KE",
+    "*CHALNE* KI AAWAZ AAYI."
+   ],
+   "shots": {
+    "0": "night_field"
+   }
+  },
+  {
+   "hi": "सुबह, बिजूका दो कदम आगे खड़ा था।",
+   "caps": [
+    "*SUBAH*,",
+    "BIJOOKA DO KADAM",
+    "*AAGE* KHADA THA."
+   ],
+   "shots": {
+    "0": "scare_moved"
+   }
+  },
+  {
+   "hi": "दूसरी रात, कुत्ते पूरी रात, खेत की तरफ़ देखकर रोते रहे।",
+   "caps": [
+    "*DOOSRI RAAT*,",
+    "KUTTE POORI RAAT,",
+    "KHET KI TARAF DEKHKAR",
+    "*ROTE* RAHE."
+   ],
+   "shots": {
+    "0": "dogs"
+   }
+  },
+  {
+   "hi": "सुबह, बिजूके का सिर, घर की तरफ़ मुड़ा हुआ था।",
+   "caps": [
+    "SUBAH, BIJOOKE KA *SIR*,",
+    "*GHAR* KI TARAF",
+    "MUDA HUA THA."
+   ],
+   "shots": {
+    "0": "scare_turned"
+   }
+  },
+  {
+   "hi": "तीसरी रात, खिड़की पर ठक-ठक हुई।",
+   "caps": [
+    "*TEESRI RAAT*,",
+    "KHIDKI PAR",
+    "*THAK-THAK* HUI."
+   ],
+   "shots": {
+    "0": "bhola_bed"
+   },
+   "pause": 0.3
+  },
+  {
+   "hi": "भोला... आँखें तो तूने दे दीं... अब अपना चेहरा भी दे दे।",
+   "caps": [
+    "\"BHOLA...",
+    "*AANKHEN* TOH TUNE DE DI...",
+    "AB APNA *CHEHRA*",
+    "BHI DE DE.\""
+   ],
+   "shots": {
+    "0": "window_scare"
+   },
+   "voice": "ghost",
+   "pause": 0.3
+  },
+  {
+   "hi": "डरकर भोला, लालटेन लेकर खेत की ओर भागा, बिजूके को जलाने।",
+   "caps": [
+    "DARKAR BHOLA,",
+    "*LAALTEN* LEKAR",
+    "KHET KI OR BHAAGA,",
+    "BIJOOKE KO *JALAANE*."
+   ],
+   "shots": {
+    "0": "walk_lantern"
+   }
+  },
+  {
+   "hi": "पर खंभा खाली था। बिजूका वहाँ नहीं था।",
+   "caps": [
+    "PAR *KHAMBHA* KHAALI THA.",
+    "BIJOOKA *WAHAN NAHI* THA."
+   ],
+   "shots": {
+    "0": "empty_pole"
+   },
+   "pause": 0.3
+  },
+  {
+   "hi": "पीछे सूखी घास सरसराई... और कंधे पर, एक ठंडा, भूसे से भरा हाथ आ टिका।",
+   "caps": [
+    "PEECHHE SOOKHI GHAAS",
+    "*SARSARAYI*...",
+    "AUR KANDHE PAR,",
+    "EK *THANDA*, BHOOSE SE BHARA",
+    "*HAATH* AA TIKA."
+   ],
+   "shots": {
+    "0": "bhola_terror",
+    "3": "hand_shoulder"
+   },
+   "pause": 0.5
+  },
+  {
+   "hi": "सुबह, गाँव वालों को खेत में, एक नया बिजूका मिला।",
+   "caps": [
+    "*SUBAH*,",
+    "GAON WAALON KO KHET MEIN,",
+    "EK *NAYA* BIJOOKA MILA."
+   ],
+   "shots": {
+    "0": "villagers_field"
+   }
+  },
+  {
+   "hi": "उसका चेहरा, हूबहू भोला जैसा था... और उसकी आँखें... पलक झपकती थीं।",
+   "caps": [
+    "USKA CHEHRA,",
+    "HOOBAHOO *BHOLA* JAISA THA...",
+    "AUR USKI AANKHEN...",
+    "*PALAK* JHAPAKTI THI."
+   ],
+   "shots": {
+    "0": "bhola_scare",
+    "2": "blink_close"
+   },
+   "pause": 0.4
+  },
+  {
+   "hi": "उस दिन से दादी, हर रात खेत की ओर दीया जलाती हैं, और कहती हैं,",
+   "caps": [
+    "US DIN SE *DADI*,",
+    "HAR RAAT KHET KI OR",
+    "*DIYA* JALAATI HAIN,",
+    "AUR KEHTI HAIN,"
+   ],
+   "shots": {
+    "0": "dadi_diya"
+   }
+  },
+  {
+   "hi": "किसी बेजान चीज़ को, चेहरा मत देना।",
+   "caps": [
+    "\"KISI *BEJAAN* CHEEZ KO,",
+    "*CHEHRA* MAT DENA.\""
+   ],
+   "shots": {
+    "0": "end_scare"
+   },
+   "voice": "dadi",
+   "pause": 1.2
+  }
+ ]
+}

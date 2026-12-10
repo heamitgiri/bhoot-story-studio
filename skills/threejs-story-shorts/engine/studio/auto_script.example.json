@@ -1,0 +1,67 @@
+{
+ "voices": {
+  "narr": "elevenlabs_gQHiMda6xlYavjPRcMYU",
+  "mamoni": "elevenlabs_2lLgWMtK52t50e2eLKAk",
+  "munni": "elevenlabs_6innPS5g5XsDV9RKarZV",
+  "outC": "elevenlabs_EepygQ226FRlWBO9b5wa"
+ },
+ "kinds": {
+  "mamoni": "adult",
+  "munni": "child"
+ },
+ "lines": [
+  {
+   "voice": "sil",
+   "sil": 2.4,
+   "shots": {
+    "+0": "wide"
+   }
+  },
+  {
+   "voice": "narr",
+   "hi": "बंगाल के इस गाँव में, साँझ ढलते ही कोई पोखर की तरफ़ नहीं जाता।",
+   "caps": [
+    "Bengal ke is gaon mein,",
+    "saanjh dhalte hi",
+    "koi *pokhar* ki taraf nahi jaata."
+   ],
+   "shots": {
+    "+1.6": "medium"
+   },
+   "pause": 1.9
+  },
+  {
+   "voice": "munni",
+   "hi": "माँ! माँ! पोखर के पास कोई मेरा नाम ले रहा था।",
+   "caps": [
+    "\"Maa! Maa!",
+    "Pokhar ke paas koi",
+    "mera *naam* le raha tha.\""
+   ],
+   "pause": 0.5
+  },
+  {
+   "voice": "mamoni",
+   "hi": "अंदर चल, मुन्नी। रात को कोई नाम पुकारे, तो पलट कर जवाब मत देना।",
+   "caps": [
+    "\"Andar chal, Munni.",
+    "Raat ko koi naam pukaare,",
+    "toh *jawaab* mat dena.\""
+   ],
+   "pause": 0.9
+  },
+  {
+   "voice": "outC",
+   "hi": "मुन्नी... ओ मुन्नी...",
+   "caps": [
+    "\"*Munni...* o Munni...\""
+   ],
+   "pause": 0.3,
+   "tag": "whispers"
+  },
+  {
+   "voice": "sil",
+   "sil": 2.6
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Kuen Ki Aawaz",
+  "lines": [
+    { "hi": "रात को अगर कुएँ से, कोई आपका नाम पुकारे,", "caps": ["RAAT KO AGAR", "*KUEN* SE,", "KOI AAPKA *NAAM*", "PUKAARE,"], "shots": {"0": "hook_mohan"} },
+    { "hi": "तो जवाब मत देना।", "caps": ["TOH *JAWAB*", "MAT DENA."], "shots": {"0": "hook_ghost"}, "pause": 0.5 },
+    { "hi": "राजस्थान, रतनपुरा की लोककथा।", "caps": ["*RAJASTHAN*,", "*RATANPURA* KI LOKKATHA."], "shots": {"0": "village"}, "label": {"at": 0, "small": "LOKKATHA", "big": "RATANPURA", "sub": "RAJASTHAN"} },
+    { "hi": "गाँव के बाहर, एक पुराना कुआँ है।", "caps": ["GAON KE BAHAR,", "EK PURANA *KUAN* HAI."], "shots": {"0": "well_night"}, "label": {"at": 1, "small": "GAON KA", "big": "PURANA KUAN"} },
+    { "hi": "पचास साल पहले, गौरी नाम की एक लड़की, उसमें गिर गई थी।", "caps": ["*PACHAAS SAAL* PEHLE,", "*GAURI* NAAM KI", "EK LADKI,", "USME *GIR* GAYI THI."], "shots": {"0": "gauri", "3": "well_fall"}, "label": {"at": 1, "small": "PACHAAS SAAL PEHLE", "big": "GAURI"} },
+    { "hi": "किसी ने, उसकी चीख नहीं सुनी।", "caps": ["KISI NE USKI *CHEEKH*", "NAHI SUNI."], "shots": {"0": "water_dark"} },
+    { "hi": "कहते हैं, तब से वो रात को, अपनों की आवाज़ में बुलाती है।", "caps": ["KEHTE HAIN,", "TAB SE VO *RAAT* KO,", "*APNO* KI AAWAZ MEIN", "BULAATI HAI."], "shots": {"0": "ghost_close"}, "label": {"at": 0, "small": "KUEN KI", "big": "CHUDAIL"} },
+    { "hi": "मोहन शहर से लौटा, और इस बात पर हँस दिया।", "caps": ["*MOHAN*", "SHEHAR SE LAUTA,", "AUR IS BAAT PAR", "*HANS* DIYA."], "shots": {"0": "mohan_day"}, "label": {"at": 0, "small": "SHEHAR SE LAUTA", "big": "MOHAN"} },
+    { "hi": "उसी रात, कुएँ से आवाज़ आई।", "caps": ["USI *RAAT*,", "KUEN SE *AAWAZ* AAYI."], "shots": {"0": "mohan_bed"} },
+    { "hi": "मोहन... बेटा...", "caps": ["\"MOHAN...", "*BETA*...\""], "shots": {"0": "well_mist"}, "voice": "ghost", "pause": 0.4 },
+    { "hi": "ये उसकी माँ की आवाज़ थी।", "caps": ["YE USKI *MAA* KI", "AAWAZ THI."], "shots": {"0": "mohan_listen"} },
+    { "hi": "वो लालटेन लेकर, कुएँ तक गया।", "caps": ["VO *LAALTEN* LEKAR,", "KUEN TAK GAYA."], "shots": {"0": "walk_lantern"} },
+    { "hi": "नीचे झाँका। पानी में, उसका चेहरा था,", "caps": ["NEECHE *JHAANKA*.", "PAANI MEIN,", "USKA *CHEHRA* THA,"], "shots": {"0": "look_down", "1": "pov_water"} },
+    { "hi": "और उसके पीछे, कोई और भी।", "caps": ["AUR USKE *PEECHE*,", "*KOI AUR* BHI."], "shots": {"0": "pov_ghost"}, "pause": 0.4 },
+    { "hi": "तभी घर से माँ की आवाज़ आई,", "caps": ["TABHI *GHAR* SE", "MAA KI AAWAZ AAYI,"], "shots": {"0": "mother"} },
+    { "hi": "मोहन! कहाँ है तू?", "caps": ["\"MOHAN!", "*KAHAN* HAI TU?\""], "shots": {"0": "mother"}, "voice": "mother" },
+    { "hi": "माँ तो घर पर थी।", "caps": ["*MAA* TOH", "*GHAR* PAR THI."], "shots": {"0": "mohan_terror"} },
+    { "hi": "तो कुएँ में... कौन था?", "caps": ["TOH KUEN MEIN...", "*KAUN* THA?"], "shots": {"0": "ghost_eyes"}, "pause": 0.5 },
+    { "hi": "सुबह, कुएँ के पास, सिर्फ उसकी लालटेन मिली।", "caps": ["*SUBAH*,", "KUEN KE PAAS,", "SIRF USKI *LAALTEN* MILI."], "shots": {"0": "well_dawn"} },
+    { "hi": "और गीले पैरों के निशान, कुएँ की तरफ जाते हुए।", "caps": ["AUR *GEELE* PAIRON KE", "*NISHAAN*,", "KUEN KI TARAF", "JAATE HUE."], "shots": {"0": "footprints"}, "label": {"at": 1, "small": "GEELE", "big": "NISHAAN"} },
+    { "hi": "तो अगर रात को, कोई आपका नाम पुकारे,", "caps": ["TOH AGAR RAAT KO,", "KOI AAPKA *NAAM* PUKAARE,"], "shots": {"0": "end_well"} },
+    { "hi": "पहले सोचना, आवाज़ कहाँ से आ रही है।", "caps": ["PEHLE *SOCHNA*,", "AAWAZ *KAHAN* SE", "AA RAHI HAI."], "shots": {"0": "end_ghost"}, "pause": 1.2 }
+  ]
+}

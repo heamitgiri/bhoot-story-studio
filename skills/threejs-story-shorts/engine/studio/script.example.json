@@ -1,0 +1,359 @@
+{
+ "voices": {
+  "narr": "elevenlabs_gQHiMda6xlYavjPRcMYU",
+  "meena": "elevenlabs_ghpi8FRVUypa36itVJTW",
+  "chhotu": "elevenlabs_VOGEEZj2Kly5dP9LrQy8",
+  "maa": "elevenlabs_EPxOXSi3HI8SSCmHimu3",
+  "dadi": "elevenlabs_wSMP2ehaozb5I36yi8vg",
+  "ramu": "elevenlabs_uyv82ARGSiPieXDxTMOc",
+  "outB": "elevenlabs_uyv82ARGSiPieXDxTMOc",
+  "outC": "elevenlabs_VOGEEZj2Kly5dP9LrQy8"
+ },
+ "lines": [
+  {
+   "voice": "sil",
+   "sil": 6.6,
+   "shots": {
+    "+0": "hook_clock",
+    "+1.6": "hook_bulb",
+    "+2.7": "black",
+    "+3.2": "hook_lalten",
+    "+4.9": "hook_door"
+   }
+  },
+  {
+   "voice": "outB",
+   "hi": "मीना... दरवाज़ा खोल।",
+   "caps": [
+    "\"Meena...",
+    "*darwaza* khol.\""
+   ],
+   "shots": {
+    "0": "hook_gap",
+    "e+0.2": "hook_meena_eyes"
+   },
+   "pause": 1.3,
+   "tag": "whispers"
+  },
+  {
+   "voice": "narr",
+   "hi": "केसरपुर में हर रात, ठीक ग्यारह बजे बिजली जाती है।",
+   "caps": [
+    "Kesarpur mein har raat,",
+    "theek *gyarah baje*",
+    "*bijli* jaati hai."
+   ],
+   "shots": {
+    "0": "gaon_wide",
+    "2": "gaon_pole"
+   },
+   "pause": 0.4
+  },
+  {
+   "voice": "narr",
+   "hi": "और फिर अँधेरे में, हर दरवाज़े पर... तीन दस्तक होती है।",
+   "caps": [
+    "Aur phir andhere mein,",
+    "har darwaze par...",
+    "*teen dastak* hoti hai."
+   ],
+   "shots": {
+    "0": "gali_dark",
+    "2": "door_knock"
+   },
+   "pause": 0.9
+  },
+  {
+   "voice": "narr",
+   "hi": "मीना सोलह साल की है। बोर्ड के इम्तिहान सिर पर हैं।",
+   "caps": [
+    "*Meena* solah saal ki hai.",
+    "Board ke *imtihaan*",
+    "sir par hain."
+   ],
+   "shots": {
+    "0": "aangan_day",
+    "+1.5": "meena_read"
+   },
+   "pause": 0.3
+  },
+  {
+   "voice": "narr",
+   "hi": "छोटू आठ साल का है, और किसी चीज़ से नहीं डरता।",
+   "caps": [
+    "*Chhotu* aath saal ka hai,",
+    "aur kisi cheez se",
+    "*nahi darta*."
+   ],
+   "shots": {
+    "0": "chhotu_kanche",
+    "2": "chhotu_grin"
+   },
+   "pause": 0.3
+  },
+  {
+   "voice": "narr",
+   "hi": "माँ का बस एक नियम है: ग्यारह से पहले, सब घर के अंदर।",
+   "caps": [
+    "*Maa* ka bas ek niyam hai:",
+    "gyarah se pehle,",
+    "sab *ghar ke andar*."
+   ],
+   "shots": {
+    "0": "maa_chulha",
+    "2": "maa_look"
+   },
+   "pause": 0.4
+  },
+  {
+   "voice": "dadi",
+   "hi": "और दस्तक का जवाब मत देना। कभी नहीं।",
+   "caps": [
+    "\"Aur dastak ka *jawab*",
+    "mat dena.",
+    "*Kabhi nahi.*\""
+   ],
+   "shots": {
+    "0": "dadi_warn",
+    "e+0.1": "meena_listen"
+   },
+   "pause": 0.5,
+   "tag": "serious"
+  },
+  {
+   "voice": "dadi",
+   "hi": "चाहे आवाज़ किसी अपने की ही क्यों न हो।",
+   "caps": [
+    "\"Chahe awaaz",
+    "kisi *apne* ki hi",
+    "kyun na ho.\""
+   ],
+   "shots": {
+    "0": "dadi_close"
+   },
+   "pause": 0.3,
+   "tag": "serious"
+  },
+  {
+   "voice": "meena",
+   "hi": "दादी, ये नियम किसने बनाए?",
+   "caps": [
+    "\"Dadi, ye niyam",
+    "kisne *banaye*?\""
+   ],
+   "shots": {
+    "0": "meena_ask"
+   },
+   "pause": 0.4,
+   "tag": "curious"
+  },
+  {
+   "voice": "dadi",
+   "hi": "जिन्होंने जवाब दिया... वो अब बता नहीं सकते।",
+   "caps": [
+    "\"Jinhone jawab diya...",
+    "wo ab *bata nahi* sakte.\""
+   ],
+   "shots": {
+    "0": "dadi_grim",
+    "e+0.1": "meena_uneasy"
+   },
+   "pause": 0.8,
+   "tag": "whispers"
+  },
+  {
+   "voice": "chhotu",
+   "hi": "भूत वूत कुछ नहीं होता, दादी!",
+   "caps": [
+    "\"*Bhoot-woot* kuch",
+    "nahi hota, Dadi!\""
+   ],
+   "shots": {
+    "0": "chhotu_tease"
+   },
+   "pause": 0.1,
+   "tag": "laughs"
+  },
+  {
+   "voice": "maa",
+   "hi": "छोटू! चुप कर।",
+   "caps": [
+    "\"Chhotu! *Chup kar.*\""
+   ],
+   "shots": {
+    "0": "maa_scold",
+    "e+0.2": "chhotu_sulk"
+   },
+   "pause": 0.7,
+   "tag": "angry"
+  },
+  {
+   "voice": "narr",
+   "hi": "शाम को रामू काका पास से गुज़रे। साथ में उनका बेटा, बिट्टू।",
+   "caps": [
+    "Shaam ko *Ramu Kaka*",
+    "paas se guzre.",
+    "Saath mein unka beta, *Bittu*."
+   ],
+   "shots": {
+    "0": "gali_dusk",
+    "2": "ramu_walk"
+   },
+   "pause": 0.3
+  },
+  {
+   "voice": "ramu",
+   "hi": "राम राम, अम्मा।",
+   "caps": [
+    "\"Ram Ram, *Amma*.\""
+   ],
+   "shots": {
+    "0": "ramu_talk"
+   },
+   "pause": 0.5
+  },
+  {
+   "voice": "narr",
+   "hi": "पर आवाज़ रामू काका की नहीं थी... वो बिट्टू की आवाज़ थी।",
+   "caps": [
+    "Par awaaz Ramu Kaka ki",
+    "nahi thi...",
+    "wo *Bittu ki awaaz* thi."
+   ],
+   "shots": {
+    "0": "meena_shiver",
+    "2": "bittu_throat"
+   },
+   "pause": 0.4
+  },
+  {
+   "voice": "narr",
+   "hi": "पिछले महीने, बिट्टू ने दस्तक का जवाब दिया था।",
+   "caps": [
+    "Pichhle mahine,",
+    "Bittu ne dastak ka",
+    "*jawab diya* tha."
+   ],
+   "shots": {
+    "0": "bittu_close",
+    "2": "dadi_look"
+   },
+   "pause": 0.2
+  },
+  {
+   "voice": "sil",
+   "sil": 3.6,
+   "shots": {
+    "+0": "gaon_dusk"
+   }
+  },
+  {
+   "voice": "narr",
+   "hi": "रात के ग्यारह बजने वाले थे।",
+   "caps": [
+    "Raat ke *gyarah* bajne",
+    "wale the."
+   ],
+   "shots": {
+    "0": "kamra_bulb",
+    "+1.4": "clock_close"
+   },
+   "pause": 0.2
+  },
+  {
+   "voice": "maa",
+   "hi": "सब लालटेन के पास आ जाओ।",
+   "caps": [
+    "\"Sab *lalten* ke paas",
+    "aa jao.\""
+   ],
+   "shots": {
+    "0": "maa_lalten"
+   },
+   "pause": 0.2,
+   "tag": "nervous"
+  },
+  {
+   "voice": "sil",
+   "sil": 4.2,
+   "shots": {
+    "+0": "bulb_flicker",
+    "+1.5": "black",
+    "+2.2": "lalten_wide"
+   }
+  },
+  {
+   "voice": "sil",
+   "sil": 3.8,
+   "shots": {
+    "+0": "door_dark",
+    "+2.3": "family_freeze"
+   }
+  },
+  {
+   "voice": "maa",
+   "hi": "श्श्श...",
+   "caps": [
+    "\"*Shhh...*\""
+   ],
+   "shots": {
+    "0": "maa_shush"
+   },
+   "pause": 0.2,
+   "tag": "whispers"
+  },
+  {
+   "voice": "sil",
+   "sil": 3.0,
+   "shots": {
+    "+0": "lalten_flame",
+    "+1.4": "chhotu_curious"
+   }
+  },
+  {
+   "voice": "chhotu",
+   "hi": "कौन है?",
+   "caps": [
+    "\"*Kaun hai?*\""
+   ],
+   "shots": {
+    "0": "chhotu_whisper",
+    "e+0.1": "maa_horror"
+   },
+   "pause": 1.0,
+   "tag": "whispers"
+  },
+  {
+   "voice": "sil",
+   "sil": 3.4,
+   "shots": {
+    "+0": "door_gap",
+    "+1.8": "meena_wait"
+   }
+  },
+  {
+   "voice": "outC",
+   "hi": "कौन है?",
+   "caps": [
+    "\"...*Kaun hai?*\""
+   ],
+   "shots": {
+    "0": "door_gap_close",
+    "e+0.3": "chhotu_terror",
+    "e+1.6": "trio_horror"
+   },
+   "pause": 2.6,
+   "tag": "whispers"
+  }
+ ],
+ "kinds": {
+  "narr": "narr",
+  "meena": "adult",
+  "chhotu": "child",
+  "maa": "adult",
+  "dadi": "old",
+  "ramu": "child",
+  "outB": "child",
+  "outC": "child"
+ }
+}

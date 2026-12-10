@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#333}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import { drawBustLayer, CAST } from '/src/bust.js';
+const list = (new URLSearchParams(location.search).get('l') || 'mohan:neutral,mohan:scared,gauri:neutral,ghost:ghost,maa:call').split(',');
+const W = 720, H = 888, c = document.createElement('canvas'); c.width = W * list.length; c.height = H; document.body.appendChild(c);
+const g = c.getContext('2d'); g.fillStyle = '#556'; g.fillRect(0, 0, c.width, c.height);
+list.forEach((it, i) => { const [n, e] = it.split(':'); g.save(); g.translate(i * W, 0); g.scale(W / 3, H / 3.7); g.lineJoin = 'round'; g.lineCap = 'round'; drawBustLayer(g, CAST[n], e); g.restore(); });
+window.INFO = { duration: 1 }; window.renderAt = () => {}; window.READY = true;
+</script></body></html>

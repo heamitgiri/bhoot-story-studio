@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#2f2420}</style></head><body><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import { CAST, drawBustLayer } from '/src/bust.js';
+import { drawFigure, drawHandPose, FW, FH } from '/src/figure.js';
+const k = new URLSearchParams(location.search).get('k') || 'dhan';
+const c = CAST[k];
+const W = 1920, H = 1080, cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const g = cv.getContext('2d');
+g.fillStyle = '#2f2420'; g.fillRect(0, 0, W, H);
+g.fillStyle = '#f4ead8'; g.font = 'bold 28px sans-serif'; g.textAlign = 'center';
+g.fillText(`2D RIG SWAP LIBRARY — ${k.toUpperCase()} (Lip-Sync Mouths + Modular Hand Poses)`, W / 2, 42);
+
+// Row 1: 8 lip-sync mouth shapes (3/4 closeup)
+const mouths = ['neutral', 'smile', 'neutral+FV', 'neutral+U', 'neutral+E', 'neutral+O', 'neutral+A', 'sad_open'];
+const mlabs = ['M / B / P', 'smile', 'F / V', 'U / oo', 'E / ee', 'O / oh', 'A / aa', 'sad / worry'];
+mouths.forEach((m, i) => {
+  const x0 = 40 + i * 230, ex = m === 'sad_open' ? 'sad+sad_open+qright' : `${m}+qright`;
+  g.save(); g.translate(x0 + 10, 68); g.scale(150, 150); g.translate(-0.78, -1.26); g.beginPath(); g.rect(0.78, 1.26, 1.38, 1.04); g.clip(); drawBustLayer(g, c, ex); g.restore();
+  g.fillStyle = '#e8dcc8'; g.font = 'bold 18px sans-serif'; g.fillText(mlabs[i], x0 + 115, 252);
+});
+
+// Row 2: 7 modular hand postures (400px zoomed)
+const hands = ['rest', 'open', 'point', 'fist', 'cup', 'pinch', 'reach'];
+hands.forEach((h, i) => {
+  const x0 = 45 + i * 265;
+  g.save(); g.fillStyle = '#3c2e29'; g.fillRect(x0 + 15, 325, 235, 250);
+  g.scale(230, 230); drawHandPose(g, c, h, (x0 + 125) / 230, 355 / 230, 0.92); g.restore();
+  g.fillStyle = '#f2c864'; g.font = 'bold 20px sans-serif'; g.fillText(h.toUpperCase(), x0 + 132, 602);
+});
+
+// Row 3: 6 live 3/4 gesture poses using GESTURES
+const poses = [
+  ['REST', null, 'calm'],
+  ['EXPLAIN (pinch)', { sh: -0.1, el: 1.18, hand: 'pinch', w: 1 }, 'neutral+E'],
+  ['POINT', { sh: -0.14, el: 1.05, hand: 'point', w: 1 }, 'warn+O'],
+  ['OFFER (open)', { sh: 0.1, el: 1.5, hand: 'open', w: 1 }, 'smile+A'],
+  ['FIST', { sh: 0.08, el: 1.38, hand: 'fist', w: 1 }, 'grim'],
+  ['HOLD (cup)', { sh: 0.02, el: 1.2, hand: 'cup', w: 1 }, 'neutral'],
+];
+poses.forEach(([lab, arm, ex], i) => {
+  const x0 = 60 + i * 305, sc = 36;
+  g.save(); g.translate(x0, 628); g.scale(sc, sc); drawFigure(g, c, 'qright', ex, arm ? { arm } : null); g.restore();
+  g.fillStyle = '#e8dcc8'; g.font = 'bold 17px sans-serif'; g.fillText(lab, x0 + 105, 1058);
+});
+window.INFO = {}; window.renderAt = () => {}; window.READY = true;
+</script></body></html>

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# One-command updater for Mac/Linux employees: pulls latest changes from GitHub and syncs Antigravity plugin.
+set -e
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+ROOT="$(cd "$SCRIPT_DIR/../../.." && pwd)"
+[ -d "$ROOT/.git" ] || ROOT="$(cd "$ROOT/.." && pwd)"
+cd "$ROOT"
+git pull --ff-only origin main
+if [ -f "$ROOT/plugin.json" ]; then
+  DST="${HOME}/.gemini/config/plugins/bhoot-story-studio"
+  mkdir -p "$DST"
+  rsync -a --delete --exclude '.git' --exclude 'videos' --exclude 'node_modules' --exclude 'out' "$ROOT/" "$DST/"
+  echo "Synced updated plugin -> $DST"
+fi
+echo "UPDATE COMPLETE. Reload Antigravity if open."

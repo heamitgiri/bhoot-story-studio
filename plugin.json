@@ -1,0 +1,6 @@
+{
+  "name": "bhoot-story-studio",
+  "version": "1.0.0",
+  "description": "Indian folk-horror and village story videos made in code: three.js ink-style characters, motion engine (no sliding/floating), moving backgrounds, ai33.pro Hindi voices, Hinglish captions, full zoom QC. Windows, Mac, Linux.",
+  "logo": "assets/logo.svg"
+}

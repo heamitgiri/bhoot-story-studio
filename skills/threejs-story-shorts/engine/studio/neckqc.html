@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#3a2e2a}</style></head><body><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { CAST, drawBustLayer, BUST } from '/src/bust.js';
+import { lineQC } from '/src/lineqc.js';
+const qp = new URLSearchParams(location.search);
+const keys = (qp.get('k') || 'tara,aama,dhan,bhuvan,sunanda,aanchari').split(',');
+lineQC(keys);
+const vmod = qp.get('v') === 'front' ? ['neutral'] : qp.get('v') === 'qright' ? ['neutral+qright'] : ['neutral', 'neutral+qright'];
+const ppu = 700, cw = 1.6, ch = 1.45, c = document.getElementById('c'); c.width = keys.length * cw * ppu / 2; c.height = vmod.length * ch * ppu / 2;
+const g = c.getContext('2d');
+vmod.forEach((ex, r) => keys.forEach((k, i) => { g.save(); g.translate(i * cw * ppu / 2, r * ch * ppu / 2); g.scale(ppu / 2, ppu / 2); g.translate(-(1.5 - cw / 2), -1.4); g.beginPath(); g.rect(1.5 - cw / 2, 1.4, cw, ch); g.clip(); drawBustLayer(g, CAST[k], ex); g.restore(); }));
+window.INFO = {}; window.renderAt = () => {}; window.READY = true;
+</script></body></html>

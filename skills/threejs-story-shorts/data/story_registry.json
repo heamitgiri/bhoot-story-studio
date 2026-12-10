@@ -1,0 +1,148 @@
+{
+ "note": "One entry per finished video, newest last. freshness.py compares a new plan.json against this list.",
+ "videos": [
+  {
+   "title": "Kuen Ki Aawaz",
+   "date": "2026-12",
+   "entity": "kuen ki aawaz (well spirit)",
+   "region": "UP village (generic)",
+   "settings": [
+    "kuan",
+    "village night"
+   ],
+   "cast": [],
+   "structure": "linear",
+   "hook": "voice in darkness",
+   "twist": "unknown",
+   "palette": "navy night"
+  },
+  {
+   "title": "Khet Ka Bijooka",
+   "date": "2026-12",
+   "entity": "bijooka (scarecrow spirit)",
+   "region": "UP village (generic)",
+   "settings": [
+    "khet",
+    "farm"
+   ],
+   "cast": [
+    "Bhola",
+    "Mohan",
+    "Gauri"
+   ],
+   "structure": "linear",
+   "hook": "strongest-image cold open",
+   "twist": "the ghost is a person",
+   "palette": "navy night"
+  },
+  {
+   "title": "Ek Diya",
+   "date": "2026-12",
+   "entity": "none (moral story)",
+   "region": "village (generic)",
+   "settings": [
+    "village"
+   ],
+   "cast": [],
+   "structure": "linear",
+   "hook": "ordinary moment",
+   "twist": "moral",
+   "palette": "warm sepia"
+  },
+  {
+   "title": "Shaadi Ka Photo",
+   "date": "2026-12",
+   "entity": "chudail (bride ghost in photos)",
+   "region": "UP village (generic)",
+   "settings": [
+    "haveli",
+    "wedding mandap"
+   ],
+   "cast": [
+    "Raju",
+    "Vikram",
+    "Pooja",
+    "Kamla",
+    "Shanti"
+   ],
+   "structure": "linear",
+   "hook": "strongest-image cold open",
+   "twist": "unknown",
+   "palette": "wedding warm + night"
+  },
+  {
+   "title": "Bijli Jaane Ke Baad",
+   "date": "2026-12",
+   "entity": "nishi daak (voice-stealing caller)",
+   "region": "UP village (generic)",
+   "settings": [
+    "kamra",
+    "aangan",
+    "gali",
+    "mandir"
+   ],
+   "cast": [
+    "Meena",
+    "Chhotu",
+    "Sushila",
+    "Dadi",
+    "Bansi",
+    "Ramu",
+    "Bittu"
+   ],
+   "structure": "linear",
+   "hook": "voice in darkness",
+   "twist": "the cure is the curse",
+   "palette": "navy night + lalten"
+  },
+  {
+   "title": "Pala Ped Ki Meethi Khushboo",
+   "entity": "yakshi (pala tree spirit)",
+   "region": "Kerala (Malabar village, words: chetta, ammachi, chunnambu)",
+   "settings": [
+    "pala tree path",
+    "nalukettu verandah"
+   ],
+   "cast": [
+    "Karthik",
+    "Ammachi",
+    "Neeli"
+   ],
+   "structure": "unreliable narrator",
+   "plot_engine": "elder-warns-disobeys",
+   "opening_type": "rule-as-question",
+   "ending_type": "cliffhanger-sting",
+   "layout_archetype": "left-house-center-tree",
+   "intro_visual": "drone_coastal",
+   "hook": "rule as a question",
+   "twist": "narrator is the ghost",
+   "palette": "monsoon emerald + kasavu ivory + night indigo",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Peepal Wali Baraat",
+   "entity": "Munjya (Konkan peepal spirit)",
+   "region": "Konkan, Maharashtra (dialect words: aaji, dada, shendi, laddu, baaraat)",
+   "settings": [
+    "Konkan wedding bazaar chowk",
+    "Ancient Peepal courtyard"
+   ],
+   "cast": [
+    "Omkar",
+    "Aaji",
+    "Gopu",
+    "Munjya"
+   ],
+   "structure": "comedy-horror",
+   "plot_engine": "elder-warns-disobeys",
+   "opening_type": "aerial-drone-dive",
+   "ending_type": "cliffhanger-sting",
+   "layout_archetype": "left-house-center-tree",
+   "intro_visual": "drone_konkan_bazaar",
+   "hook": "one wrong detail",
+   "twist": "protector-not-threat",
+   "palette": "haldi marigold warm + coastal dusk indigo",
+   "date": "2026-12-10"
+  }
+ ]
+}

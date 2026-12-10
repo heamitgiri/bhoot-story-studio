@@ -1,0 +1,18 @@
+# Security & heavy-media exclusions (never upload API keys, videos, voices, or node_modules)
+.ai33_key
+*.ai33_key
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+videos/
+out/
+vo/
+sfx/
+music/
+refs/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.log
