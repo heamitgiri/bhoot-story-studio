@@ -8,6 +8,7 @@
 import { CAST, drawBustLayer } from './bust.js';
 import { drawFigure, FW, FH, CHILD_D } from './figure.js';
 import { K } from './bust.js';
+import { faceActExpr } from './motion.js';
 
 const PPU = 200, W = Math.round(3.0 * PPU), H = Math.round(3.7 * PPU);
 const mkCv = () => { const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d', { willReadFrequently: true }); g.scale(PPU, PPU); return [cv, g]; };
@@ -323,5 +324,97 @@ export function propQC(caps = [], beats = [], { padBefore = 0.5, padAfter = 1.8 
   for (const b of bad) console.log(b);
   const props = [...byProp.keys()];
   if (!bad.length) console.log(`PROP QC: ok (${props.length ? props.join(', ') : 'none'})`);
+  return bad;
+}
+
+// Male & All-Cast Lip-Sync Visibility Gate (rule 4z-u): verifies talking expressions open the mouth cavity & teeth clearly (even with mustache + sassy/smug react).
+export function lipQC(keys) {
+  const bad = [];
+  for (const react of ['sassy', 'smug', 'amused', 'eerie', 'doubt']) {
+    const res = faceActExpr('smile', { talking: 0.68, react, t: 1.25, seed: 3 });
+    const tail = res.split('+').pop();
+    if (!/^(A|E|O|U|FV|talk|sad_open|open)$/.test(tail)) {
+      bad.push(`QC FAIL: LIP: faceActExpr('smile', {talking:0.68, react:'${react}'}) resolved to '${res}' instead of open phoneme`);
+    }
+  }
+  const mouthOpenScore = (c, expr) => {
+    const [cv, g] = mkCv();
+    drawBustLayer(g, { ...c, beard: false }, expr);
+    const d = g.getImageData(0, 0, W, H).data;
+    const x0 = Math.round(1.08 * PPU), x1 = Math.round(1.92 * PPU), y0 = Math.round(1.66 * PPU), y1 = Math.round(2.04 * PPU);
+    let px = 0;
+    for (let y = y0; y <= y1; y++) {
+      for (let x = x0; x <= x1; x++) {
+        const i = (y * W + x) * 4;
+        if (d[i + 3] < 200) continue;
+        const r = d[i], gr = d[i + 1], b = d[i + 2];
+        const isCavity = r < 72 && gr < 34 && b < 32; // dark oral cavity (#2a0e0c / #3a1210, excludes hair/mustache grey!)
+        const isTeeth = r > 225 && gr > 215 && b > 205;
+        if (isCavity || isTeeth) px++;
+      }
+    }
+    return px;
+  };
+  for (const k of keys) {
+    const c = CAST[k]; if (!c) continue;
+    const basePx = mouthOpenScore(c, 'neutral');
+    const aPx = mouthOpenScore(c, 'neutral+A');
+    const oPx = mouthOpenScore(c, 'neutral+O');
+    if (aPx - basePx < 65) bad.push(`QC FAIL: LIP: ${k} mouth (+A) barely opens (${aPx - basePx}px over closed) — mustache/lip occlusion?`);
+    if (oPx - basePx < 35) bad.push(`QC FAIL: LIP: ${k} mouth (+O) barely opens (${oPx - basePx}px over closed)`);
+  }
+  for (const b of bad) console.log(b);
+  if (!bad.length) console.log(`LIP QC: ok (${keys.join(', ')})`);
+  return bad;
+}
+
+// Physical Spinning-Wheel Cart / Cycle QC Gate (rule 4z-u): rejects baked static wheels and verifies rotation matches horizontal movement.
+export function wheelQC(crowdObj, tSamples = [0.2, 1.4]) {
+  const bad = [];
+  const carts = crowdObj?.carts || [];
+  if (!carts.length) { console.log('WHEEL QC: ok (no rolling carts)'); return bad; }
+  carts.forEach((cart, ci) => {
+    if (!cart.wMeshes || !cart.wMeshes.length) {
+      bad.push(`QC FAIL: WHEEL: cart #${ci} has 0 dynamic wheel meshes (static baked wheels forbidden)`);
+      return;
+    }
+    const snaps = tSamples.map(t => {
+      crowdObj.update(t, true);
+      return { t, x: cart.owner.a.x(t), r0: cart.wMeshes[0].wm.rotation.z };
+    });
+    let moved = false, spun = false;
+    for (let i = 1; i < snaps.length; i++) {
+      if (Math.abs(snaps[i].x - snaps[i - 1].x) > 0.20) {
+        moved = true;
+        if (Math.abs(snaps[i].r0 - snaps[i - 1].r0) > 0.08) spun = true;
+      }
+    }
+    if (moved && !spun) bad.push(`QC FAIL: WHEEL: cart #${ci} wheels frozen while owner moved`);
+  });
+  for (const b of bad) console.log(b);
+  if (!bad.length) console.log(`WHEEL QC: ok (${carts.length} rolling prop(s))`);
+  return bad;
+}
+
+// Reference-Matched Environment Surface & Prop Richness QC Gate (rule 4z-u)
+export function envRichnessQC(drawFn, { time = 'din', name = 'env', minDetailRatio = 0.008 } = {}) {
+  const EW = 960, EH = 540, cv = document.createElement('canvas');
+  cv.width = EW; cv.height = EH;
+  const g = cv.getContext('2d', { willReadFrequently: true });
+  g.save(); g.scale(EW / 16, EH / 9); drawFn(g, { time }); g.restore();
+  const d = g.getImageData(0, 0, EW, EH).data;
+  const y0 = Math.round(EH * 0.45), y1 = Math.round(EH * 0.94);
+  let detailPx = 0, total = (y1 - y0) * (EW - 2);
+  for (let y = y0; y < y1; y++) {
+    for (let x = 1; x < EW - 1; x++) {
+      const i = (y * EW + x) * 4, j = (y * EW + x - 1) * 4, k = ((y - 1) * EW + x) * 4;
+      const diff = Math.abs(d[i] - d[j]) + Math.abs(d[i + 1] - d[j + 1]) + Math.abs(d[i] - d[k]) + Math.abs(d[i + 1] - d[k + 1]);
+      if (diff > 48) detailPx++;
+    }
+  }
+  const ratio = detailPx / total;
+  const bad = ratio < minDetailRatio ? [`QC FAIL: ENV: ${name} (${time}) lacks lived-in surface/prop detail (${(ratio * 100).toFixed(2)}% < ${(minDetailRatio * 100).toFixed(2)}%)`] : [];
+  for (const b of bad) console.log(b);
+  if (!bad.length) console.log(`ENV RICHNESS QC (${name}/${time}): ok (${(ratio * 100).toFixed(2)}%)`);
   return bad;
 }

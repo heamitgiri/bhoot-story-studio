@@ -94,6 +94,7 @@ export function ambientCrowd(scene, stage, extras = []) {
 
   return {
     actors,
+    carts,
     addCart: attachRolling,
     addCycle(ownerIdx, opts = {}) {
       return attachRolling(ownerIdx, drawVillageCycle, {

@@ -2,12 +2,14 @@ import { drawKonkan, KONKAN_STAGE } from './konkan.js';
 import { clearZoneQC, placeFigure } from './stage.js';
 import { drawFigure } from './figure.js';
 import { CAST } from './bust.js';
+import { envRichnessQC } from './lineqc.js';
 
 for (const time of ['din', 'sandhya', 'raat']) {
   const probs = clearZoneQC(drawKonkan, KONKAN_STAGE, { opts: { time } });
   probs.forEach(p => console.error(p));
   if (!probs.length) console.log(`CLEAR QC (${time}): ok`);
 }
+envRichnessQC(drawKonkan, { time: 'sandhya', name: 'konkan' });
 
 const W = 1920, H = 1080, cv = document.getElementById('c');
 cv.width = W; cv.height = H;
