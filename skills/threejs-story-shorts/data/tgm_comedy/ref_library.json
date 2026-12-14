@@ -1,0 +1,2362 @@
+{
+  "schema": "./ref_dna_schema.json",
+  "videos": [
+    {
+      "id": "D1tXWcWefLQ",
+      "url": "https://youtu.be/D1tXWcWefLQ",
+      "title": "HER HUGE CHEST COULDN'T SURVIVE THE ROAST! 😂💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "fps": 24,
+      "duration_sec": 1244,
+      "sheets_dir": "data/ref_sheets/D1tXWcWefLQ",
+      "sheets": {
+        "characters": [
+          "data/ref_sheets/D1tXWcWefLQ/ref_D1_chars_1.jpg",
+          "data/ref_sheets/D1tXWcWefLQ/ref_D1_chars_2.jpg",
+          "data/ref_sheets/D1tXWcWefLQ/ref_D1_chars_3.jpg"
+        ],
+        "concept_to_design": "data/ref_sheets/D1tXWcWefLQ/ref_D1_concept_to_design.jpg",
+        "rig_motion": "data/ref_sheets/D1tXWcWefLQ/ref_D1_rig_motion.jpg",
+        "rig_zooms": "data/ref_sheets/D1tXWcWefLQ/ref_D1_rig_zooms.jpg",
+        "walk_cycles": "data/ref_sheets/D1tXWcWefLQ/ref_D1_walk_cycles_hd.jpg",
+        "funny_rig_physics": "data/ref_sheets/D1tXWcWefLQ/ref_D1_funny_rig_physics.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Immediate visual insult/roast on an absurd-looking character before any slow exposition",
+        "story_arc": [
+          "Wide character encounter",
+          "Mom/Amu spot physical oddity",
+          "3-5 escalating 0.5s literal visual roasts",
+          "Reaction or arrest/walk-off punchline"
+        ],
+        "comedy_style": "US urban visual roast comedy — literal body-part similes with instant mental picture",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black curly bob, purple eyes, teal v-tee, purple skirt)",
+          "Amu (high afro puff curls w/ temple fade, blue tee w/ tummy peek, maroon shorts, red sneakers)"
+        ],
+        "guests": [
+          {
+            "name": "Big-Chest Chubby Grandma (613s-652s)",
+            "role_in_story": "Title roast character ('HER HUGE CHEST')",
+            "joke_to_anatomy_hook": "Huge overhanging chest & wide arms over tiny pursed mouth",
+            "exaggeration_ratios": {
+              "head_scale": 1.15,
+              "chest_or_bust": "oversized_curved_double_line",
+              "belly_out": 1.4,
+              "neck_style": "thick_short",
+              "legs_and_ankles": "heavy_thighs_purple_skirt",
+              "shoe_scale": 1.0,
+              "scale_vs_kid": 1.9
+            },
+            "visual_palette_and_outfit": "Purple-blue tunic, dark purple skirt, silver-grey bun",
+            "hair_and_props": "Silver front curl + bun, gold stud earring"
+          },
+          {
+            "name": "Green Potbelly Elf-Shoe Kid (450s-535s, 609s-664s)",
+            "role_in_story": "Walks in with giant watermelon head + protruding belly + curled shoes",
+            "joke_to_anatomy_hook": "Watermelon on a toothpick neck + two broomsticks carrying a refrigerator + curved elf shoes",
+            "exaggeration_ratios": {
+              "head_scale": 2.3,
+              "chest_or_bust": "small",
+              "belly_out": "2.6x_round_with_belly_button",
+              "neck_style": "toothpick_elastic",
+              "legs_and_ankles": "0.45x_stick_legs",
+              "shoe_scale": 1.6,
+              "scale_vs_kid": 1.05
+            },
+            "visual_palette_and_outfit": "Dark green tee, black shorts, bright green curled elf shoes",
+            "hair_and_props": "3 thin scalp hairs"
+          },
+          {
+            "name": "Giant Muscular Tank-Top Dad (255s-315s, 548s-594s)",
+            "role_in_story": "Towering bodybuilder roast ('walking apartment complex / tree trunk legs')",
+            "joke_to_anatomy_hook": "2.5x towering V-torso + thick tree-trunk calves + oversized loafers",
+            "exaggeration_ratios": {
+              "head_scale": 0.95,
+              "chest_or_bust": "2.4x_broad_v_shoulders",
+              "belly_out": "muscular_bulk",
+              "neck_style": "thick",
+              "legs_and_ankles": "tree_trunk_calves",
+              "shoe_scale": 1.45,
+              "scale_vs_kid": 2.5
+            },
+            "visual_palette_and_outfit": "White tank top, dark grey shorts, black loafers",
+            "hair_and_props": "Silver buzz cut & grey goatee/beard, stud earring"
+          },
+          {
+            "name": "Torn-Singlet Potbelly Dude (843s-903s)",
+            "role_in_story": "Broke disheveled guy ('that singlet... couldn't escape poverty')",
+            "joke_to_anatomy_hook": "Dirty brown-stained ripped vest stretching over saggy potbelly",
+            "exaggeration_ratios": {
+              "head_scale": 1.0,
+              "chest_or_bust": "normal",
+              "belly_out": "2.2x_saggy_through_vest",
+              "neck_style": "normal",
+              "legs_and_ankles": "ripped_denim_shorts",
+              "shoe_scale": 1.0,
+              "scale_vs_kid": 1.8
+            },
+            "visual_palette_and_outfit": "Stained ripped white singlet, ripped blue denim shorts, black loafers",
+            "hair_and_props": "Messy receding dark hair + thick walrus mustache"
+          },
+          {
+            "name": "Other Recurring Concept Archetypes",
+            "role_in_story": "Baby w/ walrus stache & 12 hair pins (23s); Old Bald Cop w/ wrinkles (153s); Megamind bulbous skull boy (410s); Big-Nostril Bald Kid (703s); Lollipop Spiky Kid w/ giant sneakers (955s-975s); Grim Reaper w/ red eye dots & smoke poof (1001s); Skinny Bandaged Pink-Shirt Husband w/ pink glow rage eyes (1170s); Giant Red-Suit Principal over tiny ankles (1188s)"
+          }
+        ],
+        "art_style": "Uniform 2-3px black vector outlines, flat bold colors with minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> Wrist -> HandSprite; Hip -> Thigh -> Knee -> Shin -> Shoe (visible cutout overlap lines at elbows/wrists)",
+        "walk_run_cycle": {
+          "stride_style": "Stiff locked upper torso + alternating scissor hip/knee strides (observed 756.6s Bald Kid & Cop, 74.6s Purple Pixie)",
+          "upper_bob_px": 3,
+          "knee_bend_and_heel_lift": "Front knee bends cleanly while rear shoe heel lifts off ground plane",
+          "background_or_camera_sync": "Camera dollies/zooms out smoothly along X during walk (757.2s->758.0s)"
+        },
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "Fast 1-frame snap transitions on arms/points (261.8s->262.2s, 84.8s T-pose) combined with elastic torso lean",
+          "entrance_exit_fx": "Black smoke drop-in & poof out (991.2s, 1054.0s)"
+        },
+        "hand_sprite_library": [
+          "rest_flat",
+          "index_point",
+          "spread_5_finger",
+          "hand_on_chest",
+          "hand_on_chin",
+          "hand_over_mouth_gasp",
+          "prop_grip_gun_or_scythe"
+        ]
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "idle_mouth_signature": "Closed neutral or gap-tooth / upper-lip pout (Mom upper-lip curve; Lollipop kid gap smile)",
+        "teeth_and_tongue_rules": "Crisp white upper teeth row + pink rounded tongue appear cleanly on open vowels (286.5s, 281.0s)",
+        "facial_hair_clearance": "Mustache sits attached cleanly above upper mouth cavity on Baby, Cop & Torn-Singlet Dude"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": {
+          "tracking_targets": [
+            "listener_face",
+            "roasted_feature_up_or_down",
+            "side_glance"
+          ],
+          "blink_cadence_sec": "2.5-3.5s quick 3-frame blink + comedic one-eye wink (22.5s)",
+          "lid_states": [
+            "normal",
+            "judging_half_squint",
+            "wide_white_sclera_pinpoint_pupil"
+          ],
+          "overlay_fx": [
+            "neon_pink_rage_eye_glow (1170s)",
+            "red_glowing_skull_dots (1001s)"
+          ]
+        },
+        "brow_rig": "Angled inner pinch + vertical arch + forehead wrinkle stacks (only adults/babies-as-old-men; smooth on Amu)",
+        "silent_other_character_behavior": {
+          "eye_movement": "Silent Amu / bystander stares up 35 deg or darts eyes sideways at Mom",
+          "micro_reactions": [
+            "hand_on_chin_thinking (196.5s)",
+            "chest_clutch_shock (288.5s)",
+            "head_crane_tilt_back"
+          ]
+        }
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide group -> Speaker medium -> Reaction CU -> Extreme body-part insert -> Back to wide",
+        "comedy_insert_crops": [
+          "belly_over_stick_legs (640.8s)",
+          "curled_elf_shoes (654.0s)",
+          "single_loafer_stepping (280.5s)",
+          "giant_nostril_cu (703s)",
+          "huge_blue_sneakers (975s)"
+        ],
+        "punch_in_zoom_scale": "1.8x-2.8x straight jump cuts every 1-2s",
+        "impact_fx": "Sudden expression snap + close-up on final roast word"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Black Mom (sharp mid-alto)",
+          "Expressive Young Kid",
+          "Deep Bass Giant Dad",
+          "Whiny/Weak Husband"
+        ],
+        "delivery_pacing_wpm": "Fast punchy 145-165 wpm with crisp 0.25s beat holds",
+        "sfx_triggers": [
+          "Pose snap whoosh",
+          "Bounce/crane squeak",
+          "Roast impact thud/vine-boom"
+        ],
+        "bgm_style": "Minimal rhythmic comedy pizzicato / tension plucks under dialogue"
+      },
+      "8_environment_and_props": {
+        "sets": [
+          "Living Room (purple sofa, framed character photos on wall)",
+          "Sidewalk Cafe Street",
+          "Park Gazebo",
+          "City Bus Stop",
+          "Suburban Front Yard",
+          "Divorce Attorney Office (desk + clock + laptop)",
+          "Principal Office (desk + globe + US flag)"
+        ],
+        "ground_plane_rule": "Flat perspective floor band with dark shadow under shoes; desk occludes lower legs",
+        "occlusion_and_held_props": [
+          "handgun (80s)",
+          "scythe (1000s)",
+          "laptop (1126s)",
+          "globe & flag (1204s)",
+          "bandage & sling (1170s)"
+        ]
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "D1tXWcWefLQ",
+          "mean_volume_db": -15.1,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 106,
+          "silence_pct": 12.7,
+          "median_pause_sec": 0.19,
+          "max_pause_sec": 1.5,
+          "speech_burst_count": 403,
+          "median_speech_burst_sec": 0.2,
+          "bass_sfx_hits_per_min": 854.7,
+          "pitch_f0_p25_hz": 202.5,
+          "pitch_f0_median_hz": 254.0,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "D1tXWcWefLQ",
+          "analyzed_sec": 120.0,
+          "total_cuts": 59,
+          "cuts_per_min": 29.5,
+          "cuts_first_5s": 2,
+          "cuts_first_10s": 4,
+          "shot_min_sec": 0.34,
+          "shot_p25_sec": 1.0,
+          "shot_median_sec": 1.71,
+          "shot_p75_sec": 2.06,
+          "shot_max_sec": 14.58,
+          "first_10_cut_times": [
+            2.12,
+            3.62,
+            6.71,
+            8.12,
+            10.08,
+            12.33,
+            14.17,
+            15.79,
+            16.79,
+            18.67,
+            21.33,
+            21.67
+          ]
+        },
+        "captions": {
+          "id": "D1tXWcWefLQ",
+          "type": "9:16 Comp (Street)",
+          "resolution": "1080x1920",
+          "caption_top_pct": 62.0,
+          "caption_bottom_pct": 90.8,
+          "caption_center_pct": 76.4,
+          "caption_height_pct": 28.9,
+          "highlight_hex_sample": "#9edfd7"
+        },
+        "hook_title": {
+          "id": "D1tXWcWefLQ",
+          "title": "HER HUGE CHEST COULDN'T SURVIVE THE ROAST! 😂💀",
+          "aspect": "1080x1920",
+          "duration_sec": 1244
+        }
+      }
+    },
+    {
+      "id": "Z7b6HUk9Sj0",
+      "url": "https://www.youtube.com/watch?v=Z7b6HUk9Sj0",
+      "title": "Her baby is so ugly she had to return it 💀 When insults go way too far",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 769,
+      "sheets_dir": "data/ref_sheets/Z7b6HUk9Sj0",
+      "sheets": {
+        "overview": "data/ref_sheets/Z7b6HUk9Sj0/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Hospital return gag + Bus Stop + Park Gazebo + Cafe Patio + Giant Chest Lady + Bearded Hairy-Chest Woman",
+        "story_arc": [
+          "Absurd baby/body reveal in 0-3s",
+          "Fast visual comparison roasts",
+          "Doctor/Grandma/Hospital return payoff"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Huge-Chest Pink Lady (0:00)",
+          "Fat Belly Cop (6:24)",
+          "Bearded Hairy-Chest Lady (8:58)",
+          "White-Hair Mustache Grandpa (12:10)",
+          "Bus-Stop Bald Big-Nose Kid",
+          "Chubby Grandma & Green Potbelly Toddler"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Wide hanging bust silhouette",
+          "Shirt buttons straining over protruding belly",
+          "Grandpa horizontal pointing lunge (12:29)"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "hospital_reception_lobby",
+            "set_name": "Modern Hospital Waiting Lobby",
+            "layout_zones": "Left green bench sofa w/ mom & baby, center clear floor Y, right reception counter + standing doctor",
+            "palette_wall_floor_sky": "#d2ecee glass mullions / #e6dcc8 floor",
+            "signature_props": [
+              "tall glass window panes",
+              "green waiting sofa",
+              "white front desk",
+              "wall poster",
+              "doctor clipboard"
+            ]
+          },
+          {
+            "situation_tag": "urban_bus_stop",
+            "set_name": "City Bus Stop Shelter",
+            "layout_zones": "Orange canopy shelter + bench across background, sidewalk curb foreground",
+            "palette_wall_floor_sky": "#f59d1a shelter / #3e4e62 sidewalk / primary-color towers",
+            "signature_props": [
+              "orange bus shelter",
+              "white bus icon sign",
+              "yellow bench",
+              "striped road curb"
+            ]
+          },
+          {
+            "situation_tag": "park_gazebo",
+            "set_name": "Green City Park Gazebo",
+            "layout_zones": "Wooden hexagonal gazebo left-center, open green lawn + trees + high-rises",
+            "palette_wall_floor_sky": "#85c733 grass / #d26e38 gazebo roof / #72d5e8 sky",
+            "signature_props": [
+              "wooden gazebo",
+              "leafy park trees",
+              "distant skyline"
+            ]
+          },
+          {
+            "situation_tag": "cafe_brick_patio",
+            "set_name": "Red-Brick Street Storefront",
+            "layout_zones": "Green-white striped awning above seated chair on grey sidewalk",
+            "palette_wall_floor_sky": "#c44234 brick / #5bb33a stripe awning",
+            "signature_props": [
+              "striped store awning",
+              "wooden outdoor chair",
+              "sewer manhole"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "Z7b6HUk9Sj0",
+          "mean_volume_db": -19.0,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 158,
+          "silence_pct": 19.1,
+          "median_pause_sec": 0.19,
+          "max_pause_sec": 1.38,
+          "speech_burst_count": 430,
+          "median_speech_burst_sec": 0.16,
+          "bass_sfx_hits_per_min": 831.0,
+          "pitch_f0_p25_hz": 205.1,
+          "pitch_f0_median_hz": 250.0,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "Z7b6HUk9Sj0",
+          "analyzed_sec": 120.0,
+          "total_cuts": 89,
+          "cuts_per_min": 44.5,
+          "cuts_first_5s": 2,
+          "cuts_first_10s": 4,
+          "shot_min_sec": 0.29,
+          "shot_p25_sec": 0.68,
+          "shot_median_sec": 0.92,
+          "shot_p75_sec": 1.59,
+          "shot_max_sec": 5.71,
+          "first_10_cut_times": [
+            4.46,
+            5.0,
+            7.79,
+            9.58,
+            11.5,
+            15.38,
+            16.25,
+            19.92,
+            20.38,
+            21.71,
+            23.58,
+            26.75
+          ]
+        },
+        "captions": null,
+        "hook_title": {
+          "id": "Z7b6HUk9Sj0",
+          "title": "Her baby is so ugly she had to return it 💀 When insults go way too far",
+          "aspect": "1080x1920",
+          "duration_sec": 769
+        }
+      }
+    },
+    {
+      "id": "PxzGG2WAF_4",
+      "url": "https://www.youtube.com/watch?v=PxzGG2WAF_4",
+      "title": "Even the devil couldn't handle this raost",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 545,
+      "sheets_dir": "data/ref_sheets/PxzGG2WAF_4",
+      "sheets": {
+        "overview": "data/ref_sheets/PxzGG2WAF_4/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Hell Underworld + Haunted House Ghost + Giant-Ears Girl + Baseball Bat Mom",
+        "story_arc": [
+          "Mom/Amu confront Devil in Hell",
+          "Goes to Haunted House w/ Sheet Ghost",
+          "Roasts Giant-Ears Girl at home -> Mom threatens with bat"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Red Horned Devil (0:40)",
+          "White-Sheet Jagged-Mouth Ghost (1:49)",
+          "Big-Ears Pink-Bow Girl (5:54)",
+          "Purple Pixie Stache Lady (7:43)",
+          "Chubby Bus-Stop Mom (3:51)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Floating sheet ghost hover + jagged jaw swap",
+          "Giant Dumbo ears swaying on small kid head",
+          "Baseball bat gripped over shoulder (8:51)"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "hell_underworld",
+            "set_name": "Fiery Devil Underworld",
+            "layout_zones": "Volcanic rocky horizon + giant dripping red 'HELL' sign center-top",
+            "palette_wall_floor_sky": "#ff4d1a->#ffaa1d fiery gradient / #9e1b12 silhouettes",
+            "signature_props": [
+              "dripping HELL sign",
+              "jagged lava cliffs",
+              "trident devil",
+              "background silhouette imps"
+            ]
+          },
+          {
+            "situation_tag": "haunted_house_hall",
+            "set_name": "Spooky Boarded Mansion",
+            "layout_zones": "Purple staircase left, plank-boarded door center, floor foreground w/ pumpkins",
+            "palette_wall_floor_sky": "#544c63 walls / #734828 boarded planks",
+            "signature_props": [
+              "wooden nailed planks",
+              "iron staircase railing",
+              "glowing jack-o-lantern",
+              "blue rolling suitcase"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "PxzGG2WAF_4",
+          "mean_volume_db": -17.6,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 89,
+          "silence_pct": 10.6,
+          "median_pause_sec": 0.2,
+          "max_pause_sec": 0.41,
+          "speech_burst_count": 348,
+          "median_speech_burst_sec": 0.18,
+          "bass_sfx_hits_per_min": 840.0,
+          "pitch_f0_p25_hz": 195.1,
+          "pitch_f0_median_hz": 242.4,
+          "pitch_f0_p75_hz": 307.7
+        },
+        "cuts": {
+          "id": "PxzGG2WAF_4",
+          "analyzed_sec": 120.0,
+          "total_cuts": 83,
+          "cuts_per_min": 41.5,
+          "cuts_first_5s": 5,
+          "cuts_first_10s": 8,
+          "shot_min_sec": 0.33,
+          "shot_p25_sec": 0.74,
+          "shot_median_sec": 1.12,
+          "shot_p75_sec": 1.76,
+          "shot_max_sec": 6.34,
+          "first_10_cut_times": [
+            1.46,
+            2.08,
+            2.67,
+            3.25,
+            3.88,
+            6.62,
+            8.54,
+            9.88,
+            11.58,
+            12.38,
+            12.71,
+            14.33
+          ]
+        },
+        "captions": null,
+        "hook_title": {
+          "id": "PxzGG2WAF_4",
+          "title": "Even the devil couldn't handle this raost",
+          "aspect": "1080x1920",
+          "duration_sec": 545
+        }
+      }
+    },
+    {
+      "id": "LWaPbAg_b9M",
+      "url": "https://www.youtube.com/watch?v=LWaPbAg_b9M",
+      "title": "Most Aggressive Roast of all Time 💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 484,
+      "sheets_dir": "data/ref_sheets/LWaPbAg_b9M",
+      "sheets": {
+        "overview": "data/ref_sheets/LWaPbAg_b9M/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Wedding Church Roast + Divorce Attorney + 9-Ft Skinny Cell-Tower Guy + Street Cars",
+        "story_arc": [
+          "Husband humiliated at wedding altar",
+          "Divorce Attorney office escalation",
+          "Giant 9-ft skinny giraffe guy walks into living room"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "9-Ft Tall Skinny Giraffe Guy in Orange Tee (3:13)",
+          "Pink-Haired Red-Dress Glam Girl (7:03)",
+          "Purple-Bob Cheater Lady (1:36)",
+          "Divorce Attorney"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Extreme 2.6x height tower forcing Mom to bend neck up & back",
+          "Pink hair soft alpha glow strands"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "wedding_church_altar",
+            "set_name": "Stained-Glass Church Interior",
+            "layout_zones": "Vaulted arch pillars + stained-glass cross windows behind ribboned wedding chairs",
+            "palette_wall_floor_sky": "#dfd2bb walls / #3d7ed6 stained glass / #f5ecd8 chairs",
+            "signature_props": [
+              "stained-glass windows w/ cross",
+              "white wedding chairs w/ blue bows",
+              "bouquet arch"
+            ]
+          },
+          {
+            "situation_tag": "divorce_attorney_office",
+            "set_name": "Divorce Attorney Desk Office",
+            "layout_zones": "Attorney behind oak desk left w/ laptop, green sofa right for clients, clock on wall",
+            "palette_wall_floor_sky": "#c6b29a tan walls / #d88346 wooden desk",
+            "signature_props": [
+              "DIVORCE ATTORNEY wall text",
+              "wall clock",
+              "open silver laptop",
+              "6-pane window"
+            ]
+          },
+          {
+            "situation_tag": "suburban_street_cars",
+            "set_name": "Suburban Porch & Parked Cars",
+            "layout_zones": "Suburban red-trimmed house + white picket fence back, colorful sports cars foreground",
+            "palette_wall_floor_sky": "#d8e0e8 house / #52c4a8 & #8c5ce8 cars / #5ca638 lawn",
+            "signature_props": [
+              "parked sports cars",
+              "white picket fence",
+              "grey asphalt curb"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "LWaPbAg_b9M",
+          "mean_volume_db": -17.5,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 26,
+          "silence_pct": 2.8,
+          "median_pause_sec": 0.17,
+          "max_pause_sec": 0.37,
+          "speech_burst_count": 345,
+          "median_speech_burst_sec": 0.22,
+          "bass_sfx_hits_per_min": 552.7,
+          "pitch_f0_p25_hz": 161.6,
+          "pitch_f0_median_hz": 210.5,
+          "pitch_f0_p75_hz": 271.2
+        },
+        "cuts": {
+          "id": "LWaPbAg_b9M",
+          "analyzed_sec": 120.0,
+          "total_cuts": 72,
+          "cuts_per_min": 36.0,
+          "cuts_first_5s": 5,
+          "cuts_first_10s": 10,
+          "shot_min_sec": 0.29,
+          "shot_p25_sec": 0.58,
+          "shot_median_sec": 0.92,
+          "shot_p75_sec": 1.87,
+          "shot_max_sec": 10.92,
+          "first_10_cut_times": [
+            0.67,
+            1.25,
+            1.75,
+            2.58,
+            4.67,
+            5.21,
+            6.67,
+            7.83,
+            8.42,
+            9.04,
+            10.33,
+            11.79
+          ]
+        },
+        "captions": null,
+        "hook_title": {
+          "id": "LWaPbAg_b9M",
+          "title": "Most Aggressive Roast of all Time 💀",
+          "aspect": "1080x1920",
+          "duration_sec": 484
+        }
+      }
+    },
+    {
+      "id": "PtQvET0G0zc",
+      "url": "https://www.youtube.com/watch?v=PtQvET0G0zc",
+      "title": "This Roast Went Too Far",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 568,
+      "sheets_dir": "data/ref_sheets/PtQvET0G0zc",
+      "sheets": {
+        "overview": "data/ref_sheets/PtQvET0G0zc/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Sunset Restaurant + Kid Bedroom Selfie + NYC Brick Taxi Street + Hell Devil + Waterfront Bridge",
+        "story_arc": [
+          "Mom/Dad argue at sunset dinner",
+          "Amu films mirror/phone roast in bedroom",
+          "Brick street bald guy + Red-railing park forehead-teeth girl"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Bald Green-Tee Tall Guy (4:15)",
+          "Red Horned Devil (5:55)",
+          "Curly-Pigtail Tall-Forehead Buck-Tooth Girl (7:34)",
+          "Pregnant Mom (8:31)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Amu holding vertical smartphone selfie pose w/ eyebrow squint (3:04)",
+          "Tall bald neck stretch"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "sunset_highrise_cafe",
+            "set_name": "Sunset City Balcony Cafe",
+            "layout_zones": "Floor-to-ceiling skyline windows back, round white-cloth table center, potted plant",
+            "palette_wall_floor_sky": "#f7a278->#ffd888 sunset towers / #f2efe9 linen",
+            "signature_props": [
+              "pastel high-rise sunset",
+              "leafy pot plant",
+              "round cafe table"
+            ]
+          },
+          {
+            "situation_tag": "kid_bedroom_selfie",
+            "set_name": "Wooden Kid Bedroom",
+            "layout_zones": "Large wooden headboard + bed center filling lower frame, ocean painting + hanging lamp above",
+            "palette_wall_floor_sky": "#8a4218 wood / #f7b377 wall / #7ac6d8 art",
+            "signature_props": [
+              "striped pillow bed",
+              "framed beach palm painting",
+              "wooden nightstand lamp"
+            ]
+          },
+          {
+            "situation_tag": "brick_taxi_street",
+            "set_name": "NYC Brick Apartment & Taxi",
+            "layout_zones": "Red brick building + barred basement windows behind checkered yellow taxi hood",
+            "palette_wall_floor_sky": "#a83828 brick / #f5c22c yellow cab",
+            "signature_props": [
+              "red brick wall",
+              "wrought-iron window bars",
+              "flowerpot birds",
+              "checkered NYC taxi hood"
+            ]
+          },
+          {
+            "situation_tag": "waterfront_red_bridge",
+            "set_name": "Park Bridge Red Railing",
+            "layout_zones": "Red metal guard rail midground, dark teal park trees & high-rises behind",
+            "palette_wall_floor_sky": "#0f7a85 teal backdrop / #8f3524 red rail",
+            "signature_props": [
+              "red bridge railing",
+              "city skyscrapers",
+              "green park bushes"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "PtQvET0G0zc",
+          "mean_volume_db": -16.4,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 48,
+          "silence_pct": 5.3,
+          "median_pause_sec": 0.18,
+          "max_pause_sec": 0.35,
+          "speech_burst_count": 382,
+          "median_speech_burst_sec": 0.2,
+          "bass_sfx_hits_per_min": 441.7,
+          "pitch_f0_p25_hz": 140.4,
+          "pitch_f0_median_hz": 195.1,
+          "pitch_f0_p75_hz": 254.0
+        },
+        "cuts": {
+          "id": "PtQvET0G0zc",
+          "analyzed_sec": 120.0,
+          "total_cuts": 25,
+          "cuts_per_min": 12.5,
+          "cuts_first_5s": 1,
+          "cuts_first_10s": 2,
+          "shot_min_sec": 0.25,
+          "shot_p25_sec": 0.91,
+          "shot_median_sec": 3.65,
+          "shot_p75_sec": 6.48,
+          "shot_max_sec": 18.91,
+          "first_10_cut_times": [
+            4.67,
+            5.58,
+            18.96,
+            25.5,
+            26.42,
+            31.17,
+            32.08,
+            38.38,
+            57.29,
+            62.42,
+            64.33,
+            65.04
+          ]
+        },
+        "captions": null,
+        "hook_title": {
+          "id": "PtQvET0G0zc",
+          "title": "This Roast Went Too Far",
+          "aspect": "1080x1920",
+          "duration_sec": 568
+        }
+      }
+    },
+    {
+      "id": "qmW_iAlD208",
+      "url": "https://www.youtube.com/watch?v=qmW_iAlD208",
+      "title": "😂 THIS IS FUNNY / PREPARE FOR NON-STOP LAUGHTER 😂 (FUNNY COMPILATION)",
+      "channel": "TGM CARTOON",
+      "aspect": "1280x720",
+      "orientation": "16:9_landscape",
+      "fps": 24,
+      "duration_sec": 1938,
+      "sheets_dir": "data/ref_sheets/qmW_iAlD208",
+      "sheets": {
+        "overview": "data/ref_sheets/qmW_iAlD208/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "32-Min 16:9 Family Compilation — Dining Room, Bathroom, Kitchen, Classroom, Sidewalk Cafe, Front Yard",
+        "story_arc": [
+          "16:9 classic Amu naive/smart-aleck questions with Dad/Mom/Teacher",
+          "Literal misinterpretations leading to chaos",
+          "Punchy freeze-stare reactions"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 2.2,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Pregnant Mom (6:03)",
+          "Glasses Bald Teacher/Uncle (12:06)",
+          "Goofy High-Knee Stomp Neighbor (4:02)",
+          "School Kid Trio (22:52)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "16:9 full-room staging",
+          "Comedic high-knee goose-stomp walk cycle (4:02)",
+          "Seated dinner & desk prop layering"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "dining_breakfast_table",
+            "set_name": "Family Dining Table (16:9)",
+            "layout_zones": "Round cream dining table center, 3 wooden chairs around, bright patio windows behind",
+            "palette_wall_floor_sky": "#efe8d6 wall / #9e7552 wood chairs",
+            "signature_props": [
+              "breakfast plates",
+              "coffee mugs",
+              "orange tablecloth",
+              "patio window"
+            ]
+          },
+          {
+            "situation_tag": "kitchen_stove_fridge",
+            "set_name": "Home Kitchen",
+            "layout_zones": "Brown lower cabinets & black stove left, white counter + microwave + grey fridge right",
+            "palette_wall_floor_sky": "#ece6da backsplash / #8f4e22 wood doors",
+            "signature_props": [
+              "stove burners",
+              "pink cooking pot",
+              "hanging spoons/ladle",
+              "black-white microwave",
+              "fridge"
+            ]
+          },
+          {
+            "situation_tag": "white_tiled_bathroom",
+            "set_name": "Ceramic Tile Bathroom",
+            "layout_zones": "Grid tile wall full background, white porcelain toilet right",
+            "palette_wall_floor_sky": "#f4f7f8 light-grey tiles",
+            "signature_props": [
+              "ceramic tile grid",
+              "white flush toilet"
+            ]
+          },
+          {
+            "situation_tag": "classroom_chalkboard",
+            "set_name": "School Classroom",
+            "layout_zones": "Large dark-green chalkboard back wall w/ handwritten math/words, wooden teacher desk",
+            "palette_wall_floor_sky": "#3a4d42 chalkboard / #e6dec8 wall",
+            "signature_props": [
+              "chalkboard w/ chalk writing",
+              "wooden desk",
+              "window blinds"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "qmW_iAlD208",
+          "mean_volume_db": -23.8,
+          "max_volume_db": -2.1,
+          "analyzed_sec": 180.0,
+          "silence_count": 798,
+          "silence_pct": 168.9,
+          "median_pause_sec": 0.3,
+          "max_pause_sec": 3.41,
+          "speech_burst_count": 288,
+          "median_speech_burst_sec": 0.36,
+          "bass_sfx_hits_per_min": 111.7,
+          "pitch_f0_p25_hz": 197.5,
+          "pitch_f0_median_hz": 235.3,
+          "pitch_f0_p75_hz": 285.7
+        },
+        "cuts": {
+          "id": "qmW_iAlD208",
+          "analyzed_sec": 120.0,
+          "total_cuts": 21,
+          "cuts_per_min": 10.5,
+          "cuts_first_5s": 2,
+          "cuts_first_10s": 5,
+          "shot_min_sec": 0.79,
+          "shot_p25_sec": 2.18,
+          "shot_median_sec": 3.4,
+          "shot_p75_sec": 6.88,
+          "shot_max_sec": 20.21,
+          "first_10_cut_times": [
+            1.17,
+            3.92,
+            6.08,
+            8.33,
+            9.54,
+            24.67,
+            28.17,
+            28.96,
+            32.54,
+            40.58,
+            43.67,
+            58.71
+          ]
+        },
+        "captions": {
+          "id": "qmW_iAlD208",
+          "type": "16:9 Comp (Yard)",
+          "resolution": "1280x720",
+          "caption_top_pct": 61.9,
+          "caption_bottom_pct": 95.8,
+          "caption_center_pct": 78.9,
+          "caption_height_pct": 34.0,
+          "highlight_hex_sample": "#d881fe"
+        },
+        "hook_title": {
+          "id": "qmW_iAlD208",
+          "title": "😂 THIS IS FUNNY / PREPARE FOR NON-STOP LAUGHTER 😂 (FUNNY COMPILATION)",
+          "aspect": "1280x720",
+          "duration_sec": 1938
+        }
+      }
+    },
+    {
+      "id": "Jub8i1P3Yvc",
+      "url": "https://www.youtube.com/watch?v=Jub8i1P3Yvc",
+      "title": "😂HOW ARE BABIES MADE😂 AH AH MY CHEST I AM ABOUT TO FAINT / FUNNY AMU (TGM CARTOON)",
+      "channel": "TGM CARTOON",
+      "aspect": "1280x720",
+      "orientation": "16:9_landscape",
+      "fps": 24,
+      "duration_sec": 268,
+      "sheets_dir": "data/ref_sheets/Jub8i1P3Yvc",
+      "sheets": {
+        "overview": "data/ref_sheets/Jub8i1P3Yvc/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "16:9 Living Room Chairs — Amu asks Dad 'How are babies made' -> Dad faints & topples chair",
+        "story_arc": [
+          "Son asks awkward adult question calmly",
+          "Dad tries deflecting & sweats",
+          "Dad fakes chest pain, topples backwards in wooden chair, slams floor, pops up rubbing neck"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 2.2,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Skinny Bearded Dad in Pink Shirt (Main 16:9 Sitcom Rig)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Best slapstick faint sequence in entire channel: recline kick (174s) -> chair overturn impact (204s) -> neck rub recovery + wink (234s)"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "two_chair_patio_window_room",
+            "set_name": "Cream Two-Chair Study Room (16:9)",
+            "layout_zones": "Two wooden chairs angled on clean cream floor, twin leafy windows behind, flower pots left",
+            "palette_wall_floor_sky": "#f2edd8 cream / #8a562d wood",
+            "signature_props": [
+              "tipped/upright wooden chairs",
+              "potted pink flowers",
+              "wooden pond-view windows"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "Jub8i1P3Yvc",
+          "mean_volume_db": -10.7,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 180.0,
+          "silence_count": 5,
+          "silence_pct": 0.9,
+          "median_pause_sec": 0.2,
+          "max_pause_sec": 0.83,
+          "speech_burst_count": 170,
+          "median_speech_burst_sec": 0.5,
+          "bass_sfx_hits_per_min": 472.7,
+          "pitch_f0_p25_hz": 156.9,
+          "pitch_f0_median_hz": 207.8,
+          "pitch_f0_p75_hz": 266.7
+        },
+        "cuts": {
+          "id": "Jub8i1P3Yvc",
+          "analyzed_sec": 120.0,
+          "total_cuts": 15,
+          "cuts_per_min": 7.5,
+          "cuts_first_5s": 1,
+          "cuts_first_10s": 1,
+          "shot_min_sec": 0.79,
+          "shot_p25_sec": 1.85,
+          "shot_median_sec": 2.71,
+          "shot_p75_sec": 10.26,
+          "shot_max_sec": 28.0,
+          "first_10_cut_times": [
+            1.0,
+            10.42,
+            11.79,
+            14.29,
+            42.29,
+            43.08,
+            45.67,
+            49.04,
+            51.0,
+            63.79,
+            65.83,
+            72.58
+          ]
+        },
+        "captions": {
+          "id": "Jub8i1P3Yvc",
+          "type": "16:9 Wide (Study)",
+          "resolution": "1280x720",
+          "caption_top_pct": 61.9,
+          "caption_bottom_pct": 95.8,
+          "caption_center_pct": 78.9,
+          "caption_height_pct": 34.0,
+          "highlight_hex_sample": "#cd82cf"
+        },
+        "hook_title": {
+          "id": "Jub8i1P3Yvc",
+          "title": "😂HOW ARE BABIES MADE😂 AH AH MY CHEST I AM ABOUT TO FAINT / FUNNY AMU (TGM CARTOON)",
+          "aspect": "1280x720",
+          "duration_sec": 268
+        }
+      }
+    },
+    {
+      "id": "Jt3QlF8ka-I",
+      "url": "https://www.youtube.com/watch?v=Jt3QlF8ka-I",
+      "title": "When kids look like grandparents 😂💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 85,
+      "sheets_dir": "data/ref_sheets/Jt3QlF8ka-I",
+      "sheets": {
+        "overview": "data/ref_sheets/Jt3QlF8ka-I/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Scenic City Park — 'When kids look like grandparents' (Deeply wrinkled kids)",
+        "story_arc": [
+          "Mom asks why 'grandparents' are playing in kids' park",
+          "Kids claim 'I'm only 7!'",
+          "Mom roasts forehead wrinkles & pension look"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Grandma-Faced Pigtail Girl (0:05)",
+          "Grandpa-Faced Bald 7yo Boy (0:48)",
+          "Stout Purple-Top Park Mom (0:08)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Child body proportions + elder wrinkle/eye-bag face kit swap (contrast gag)"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "scenic_city_park_trees",
+            "set_name": "City Park Lawn & High-Rises",
+            "layout_zones": "Pastel apartment skyline back, yellow/olive trees + lamp posts midground, bright green lawn foreground",
+            "palette_wall_floor_sky": "#6bd1dc sky / #87cf3c lawn / #9cc298 towers",
+            "signature_props": [
+              "green streetlamp",
+              "curved park trees",
+              "distant pastel buildings"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "Jt3QlF8ka-I",
+          "mean_volume_db": -15.8,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 84.6,
+          "silence_count": 14,
+          "silence_pct": 3.3,
+          "median_pause_sec": 0.19,
+          "max_pause_sec": 0.35,
+          "speech_burst_count": 177,
+          "median_speech_burst_sec": 0.24,
+          "bass_sfx_hits_per_min": 858.7,
+          "pitch_f0_p25_hz": 207.8,
+          "pitch_f0_median_hz": 254.0,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "Jt3QlF8ka-I",
+          "analyzed_sec": 85.0,
+          "total_cuts": 83,
+          "cuts_per_min": 58.6,
+          "cuts_first_5s": 4,
+          "cuts_first_10s": 10,
+          "shot_min_sec": 0.29,
+          "shot_p25_sec": 0.69,
+          "shot_median_sec": 0.87,
+          "shot_p75_sec": 1.3,
+          "shot_max_sec": 3.5,
+          "first_10_cut_times": [
+            1.75,
+            2.92,
+            3.75,
+            4.62,
+            6.21,
+            6.92,
+            7.46,
+            8.21,
+            9.08,
+            9.71,
+            11.29,
+            13.04
+          ]
+        },
+        "captions": {
+          "id": "Jt3QlF8ka-I",
+          "type": "9:16 Short (Park)",
+          "resolution": "720x1280",
+          "caption_top_pct": 76.0,
+          "caption_bottom_pct": 78.3,
+          "caption_center_pct": 77.1,
+          "caption_height_pct": 2.3,
+          "highlight_hex_sample": "#97dce6"
+        },
+        "hook_title": {
+          "id": "Jt3QlF8ka-I",
+          "title": "When kids look like grandparents 😂💀",
+          "aspect": "1080x1920",
+          "duration_sec": 85
+        }
+      }
+    },
+    {
+      "id": "fxmgAS0nP5Q",
+      "url": "https://www.youtube.com/watch?v=fxmgAS0nP5Q",
+      "title": "They picked the wrong person to mess with! 😂💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 93,
+      "sheets_dir": "data/ref_sheets/fxmgAS0nP5Q",
+      "sheets": {
+        "overview": "data/ref_sheets/fxmgAS0nP5Q/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Living Room Sofa — Fat Belly Cop + Walking Skeleton Old Man + Handcuffs Threat",
+        "story_arc": [
+          "Cop threatens arrest w/ handcuffs",
+          "Mom roasts giant bursting uniform belly & skinny old witness",
+          "To-be-continued snap ending"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Fat Belly Cop w/ Handcuffs (0:15, 0:40, 1:05)",
+          "Walking Skeleton Frail Bald Old Man (0:06, 0:24)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Belly bulging under police belt",
+          "Hunched thin old skeleton posture",
+          "Handcuffs held prop"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "living_room_sofa",
+            "set_name": "TGM Default Living Room",
+            "layout_zones": "Pink sofa midground, pink bookshelf right, B&W Amu/family framed wall art top, slate blue wall",
+            "palette_wall_floor_sky": "#8fa2b8 wall / #bd6e68 sofa / #e32477 shelf",
+            "signature_props": [
+              "framed B&W character portraits",
+              "pink bookcase w/ green bottles",
+              "hanging ceiling bulb"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "fxmgAS0nP5Q",
+          "mean_volume_db": -15.0,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 92.9,
+          "silence_count": 8,
+          "silence_pct": 1.4,
+          "median_pause_sec": 0.16,
+          "max_pause_sec": 0.22,
+          "speech_burst_count": 204,
+          "median_speech_burst_sec": 0.22,
+          "bass_sfx_hits_per_min": 862.2,
+          "pitch_f0_p25_hz": 199.4,
+          "pitch_f0_median_hz": 250.0,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "fxmgAS0nP5Q",
+          "analyzed_sec": 93.0,
+          "total_cuts": 37,
+          "cuts_per_min": 23.9,
+          "cuts_first_5s": 1,
+          "cuts_first_10s": 4,
+          "shot_min_sec": 0.5,
+          "shot_p25_sec": 1.44,
+          "shot_median_sec": 2.42,
+          "shot_p75_sec": 3.22,
+          "shot_max_sec": 7.46,
+          "first_10_cut_times": [
+            1.5,
+            6.12,
+            7.54,
+            9.42,
+            12.54,
+            14.54,
+            18.0,
+            19.21,
+            20.38,
+            23.0,
+            27.88,
+            28.46
+          ]
+        },
+        "captions": {
+          "id": "fxmgAS0nP5Q",
+          "type": "9:16 Short (Cop)",
+          "resolution": "720x1280",
+          "caption_top_pct": 62.0,
+          "caption_bottom_pct": 90.8,
+          "caption_center_pct": 76.4,
+          "caption_height_pct": 28.9,
+          "highlight_hex_sample": "#6aa4e7"
+        },
+        "hook_title": {
+          "id": "fxmgAS0nP5Q",
+          "title": "They picked the wrong person to mess with! 😂💀",
+          "aspect": "1080x1920",
+          "duration_sec": 93
+        }
+      }
+    },
+    {
+      "id": "9wd_BvcV_bg",
+      "url": "https://www.youtube.com/watch?v=9wd_BvcV_bg",
+      "title": "Her confidence did not survive 💀😂",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 92,
+      "sheets_dir": "data/ref_sheets/9wd_BvcV_bg",
+      "sheets": {
+        "overview": "data/ref_sheets/9wd_BvcV_bg/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Red-Brick Cafe Awning — Ancient Hunched Grandma w/ Wooden Cane + Black Cop in Chair",
+        "story_arc": [
+          "Mom questions Grandma's age ('present during creation / Big Bang')",
+          "Grandma leans heavily on cane screaming 'DAMN!'",
+          "Cop keeps yelling 'WHAT?!' from chair"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Ancient 90yo Hunched Grandma w/ Cane (0:18, 0:55)",
+          "Seated Black Cop in Blue Uniform (1:16)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Permanent 35-deg hunched spine + trembling wooden cane hold",
+          "Seated cop ear-cupping reaction"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "cafe_brick_patio",
+            "set_name": "Red-Brick Sidewalk Awning",
+            "layout_zones": "Green-white awning + red apartment wall behind wooden chair on grey pavement",
+            "palette_wall_floor_sky": "#bf3f31 red wall / #52b337 awning",
+            "signature_props": [
+              "striped store awning",
+              "wooden cane prop",
+              "sidewalk drain cover"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "9wd_BvcV_bg",
+          "mean_volume_db": -16.2,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 92.5,
+          "silence_count": 18,
+          "silence_pct": 5.1,
+          "median_pause_sec": 0.23,
+          "max_pause_sec": 0.45,
+          "speech_burst_count": 216,
+          "median_speech_burst_sec": 0.16,
+          "bass_sfx_hits_per_min": 918.9,
+          "pitch_f0_p25_hz": 210.5,
+          "pitch_f0_median_hz": 254.0,
+          "pitch_f0_p75_hz": 326.5
+        },
+        "cuts": {
+          "id": "9wd_BvcV_bg",
+          "analyzed_sec": 92.0,
+          "total_cuts": 98,
+          "cuts_per_min": 63.9,
+          "cuts_first_5s": 5,
+          "cuts_first_10s": 12,
+          "shot_min_sec": 0.3,
+          "shot_p25_sec": 0.63,
+          "shot_median_sec": 0.87,
+          "shot_p75_sec": 1.15,
+          "shot_max_sec": 2.21,
+          "first_10_cut_times": [
+            1.58,
+            2.33,
+            3.04,
+            3.67,
+            4.58,
+            5.29,
+            6.0,
+            6.62,
+            7.75,
+            8.54,
+            9.17,
+            9.75
+          ]
+        },
+        "captions": {
+          "id": "9wd_BvcV_bg",
+          "type": "9:16 Short (Patio)",
+          "resolution": "720x1280",
+          "caption_top_pct": 64.9,
+          "caption_bottom_pct": 80.9,
+          "caption_center_pct": 72.9,
+          "caption_height_pct": 16.0,
+          "highlight_hex_sample": "#cdb88b"
+        },
+        "hook_title": {
+          "id": "9wd_BvcV_bg",
+          "title": "Her confidence did not survive 💀😂",
+          "aspect": "1080x1920",
+          "duration_sec": 92
+        }
+      }
+    },
+    {
+      "id": "7BOvi_wFaB0",
+      "url": "https://www.youtube.com/watch?v=7BOvi_wFaB0",
+      "title": "She came for a makeover and left with emotional damage! 😂💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 92,
+      "sheets_dir": "data/ref_sheets/7BOvi_wFaB0",
+      "sheets": {
+        "overview": "data/ref_sheets/7BOvi_wFaB0/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Plastic Surgery Reception — Botched Lumpy-Face Pink-Bun Woman wants Makeover",
+        "story_arc": [
+          "Botched client enters reception demanding fix",
+          "Mom asks if she survived an earthquake / before-picture roast",
+          "Crooked-eye close-ups"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Botched Surgery Pink-Bun Woman w/ Crooked Eyes & Swollen Cheeks (0:39, 1:01)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Misaligned pupils looking in two directions simultaneously ('checking tomorrow's weather')",
+          "Massive swollen jaw lines"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "plastic_surgery_clinic",
+            "set_name": "Plastic & Reconstructive Surgery Desk",
+            "layout_zones": "Receptionist Mom behind orange desk w/ signage left, red sofa + ultrasound/surgical trolley right",
+            "palette_wall_floor_sky": "#d2dba0 olive cream / #db7b27 orange desk",
+            "signature_props": [
+              "PLASTIC & RECONSTRUCTIVE SURGERY signage",
+              "colorful bookshelves",
+              "wheeled medical equipment machine",
+              "red client sofa"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "7BOvi_wFaB0",
+          "mean_volume_db": -15.2,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 92.4,
+          "silence_count": 10,
+          "silence_pct": 2.7,
+          "median_pause_sec": 0.26,
+          "max_pause_sec": 0.37,
+          "speech_burst_count": 199,
+          "median_speech_burst_sec": 0.22,
+          "bass_sfx_hits_per_min": 825.6,
+          "pitch_f0_p25_hz": 210.5,
+          "pitch_f0_median_hz": 254.0,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "7BOvi_wFaB0",
+          "analyzed_sec": 92.0,
+          "total_cuts": 111,
+          "cuts_per_min": 72.4,
+          "cuts_first_5s": 5,
+          "cuts_first_10s": 10,
+          "shot_min_sec": 0.29,
+          "shot_p25_sec": 0.58,
+          "shot_median_sec": 0.75,
+          "shot_p75_sec": 0.98,
+          "shot_max_sec": 2.54,
+          "first_10_cut_times": [
+            1.04,
+            2.17,
+            3.33,
+            4.08,
+            4.79,
+            6.58,
+            7.25,
+            8.08,
+            9.0,
+            10.0,
+            11.0,
+            11.71
+          ]
+        },
+        "captions": {
+          "id": "7BOvi_wFaB0",
+          "type": "9:16 Short (Clinic)",
+          "resolution": "720x1280",
+          "caption_top_pct": 62.0,
+          "caption_bottom_pct": 95.9,
+          "caption_center_pct": 78.9,
+          "caption_height_pct": 34.0,
+          "highlight_hex_sample": "#cc640c"
+        },
+        "hook_title": {
+          "id": "7BOvi_wFaB0",
+          "title": "She came for a makeover and left with emotional damage! 😂💀",
+          "aspect": "1080x1920",
+          "duration_sec": 92
+        }
+      }
+    },
+    {
+      "id": "6WPzA3tCQR4",
+      "url": "https://www.youtube.com/watch?v=6WPzA3tCQR4",
+      "title": "She walked in confident, big mistake 😂💀",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 85,
+      "sheets_dir": "data/ref_sheets/6WPzA3tCQR4",
+      "sheets": {
+        "overview": "data/ref_sheets/6WPzA3tCQR4/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Living Room Sofa — Bearded Hairy-Chest Woman Roasts Back",
+        "story_arc": [
+          "Woman with thick beard & hairy chest struts into living room",
+          "Mom/Amu roast 'somebody's uncle / grizzly bear'",
+          "Heavy dramatic hand-on-chest reaction"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Bearded Hairy-Chest Pink-Shirt Woman (0:08, 0:36, 0:51)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Curly beard + chest hair decal layer over voluptuous bust torso + bright red lipstick contrast"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "living_room_sofa",
+            "set_name": "TGM Default Living Room",
+            "layout_zones": "Same core home set with Amu reaction cutaway",
+            "palette_wall_floor_sky": "#8fa2b8 wall / #bd6e68 sofa",
+            "signature_props": [
+              "framed portraits",
+              "pink shelf",
+              "brown coffee table"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "6WPzA3tCQR4",
+          "mean_volume_db": -15.0,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 84.6,
+          "silence_count": 13,
+          "silence_pct": 3.6,
+          "median_pause_sec": 0.25,
+          "max_pause_sec": 0.36,
+          "speech_burst_count": 157,
+          "median_speech_burst_sec": 0.28,
+          "bass_sfx_hits_per_min": 885.0,
+          "pitch_f0_p25_hz": 207.8,
+          "pitch_f0_median_hz": 246.2,
+          "pitch_f0_p75_hz": 313.7
+        },
+        "cuts": {
+          "id": "6WPzA3tCQR4",
+          "analyzed_sec": 85.0,
+          "total_cuts": 49,
+          "cuts_per_min": 34.6,
+          "cuts_first_5s": 0,
+          "cuts_first_10s": 3,
+          "shot_min_sec": 0.29,
+          "shot_p25_sec": 0.56,
+          "shot_median_sec": 1.44,
+          "shot_p75_sec": 2.49,
+          "shot_max_sec": 5.83,
+          "first_10_cut_times": [
+            5.83,
+            7.83,
+            9.5,
+            10.58,
+            12.46,
+            12.88,
+            15.46,
+            19.75,
+            20.54,
+            21.08,
+            21.62,
+            22.29
+          ]
+        },
+        "captions": {
+          "id": "6WPzA3tCQR4",
+          "type": "9:16 Short (Sofa)",
+          "resolution": "720x1280",
+          "caption_top_pct": 79.8,
+          "caption_bottom_pct": 82.5,
+          "caption_center_pct": 81.2,
+          "caption_height_pct": 2.7,
+          "highlight_hex_sample": "#92dfe7"
+        },
+        "hook_title": {
+          "id": "6WPzA3tCQR4",
+          "title": "She walked in confident, big mistake 😂💀",
+          "aspect": "1080x1920",
+          "duration_sec": 85
+        }
+      }
+    },
+    {
+      "id": "SPqijCk_aw8",
+      "url": "https://www.youtube.com/watch?v=SPqijCk_aw8",
+      "title": "The baby wasn’t ready for this 💀😂",
+      "channel": "TGM CARTOON",
+      "aspect": "1080x1920",
+      "orientation": "9:16_vertical",
+      "fps": 24,
+      "duration_sec": 95,
+      "sheets_dir": "data/ref_sheets/SPqijCk_aw8",
+      "sheets": {
+        "overview": "data/ref_sheets/SPqijCk_aw8/overview.jpg",
+        "master_envs": "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+        "master_chars": "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+        "master_rig_actions": "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+      },
+      "1_story_hook_dna": {
+        "hook_0_to_3s": "Hospital Delivery Lobby — Chubby Pink-Bun Mom w/ Hairy Mustache Newborn + Handsome Bald Doctor",
+        "story_arc": [
+          "Chubby mom holds creepy adult-faced baby in hospital",
+          "Mom tries returning baby to reception desk",
+          "Doctor reacts w/ hand-on-head clipboard"
+        ],
+        "comedy_style": "US visual roast & absurd physical juxtaposition (0.5s instant gag)",
+        "avg_words_per_line": 6.5,
+        "avg_cut_seconds": 1.4,
+        "punchline_pause_sec": 0.25
+      },
+      "2_characters_concept_exaggeration": {
+        "main_fixed_cast": [
+          "Mom (black bob, purple eyes, teal top, purple skirt)",
+          "Amu (puff curls, blue tee w/ tummy peek, maroon shorts, sneakers)"
+        ],
+        "guests": [
+          "Chubby Pink-Bun Woman (0:15)",
+          "Hairy Mustache Newborn Baby (0:15)",
+          "Tall Bald Doctor in Lab Coat w/ Clipboard (0:19)"
+        ],
+        "art_style": "Clean 2-3px uniform vector outlines, flat bold colors, minimal soft cel-shadow, zero cross-hatching"
+      },
+      "3_rig_joints_walk_and_funny_physics": {
+        "bone_hierarchy": "Cutout 2D puppet rig (Hips -> Torso -> Neck -> Head; Shoulder -> UpperArm -> Elbow -> Forearm -> HandSprite)",
+        "rig_and_motion_highlights": [
+          "Cradled baby held across chubby mom torso",
+          "Doctor hand-on-forehead exasperation"
+        ],
+        "funny_body_physics": {
+          "waist_fold_deg": 25,
+          "rubber_spine_side_tilt_deg": 35,
+          "elastic_neck_crane_deg": 35,
+          "pose_transition_style": "1-frame arm/expression snap + elastic spine tilt"
+        }
+      },
+      "4_lip_sync_and_mouth_map": {
+        "phoneme_shapes": [
+          "tight_line",
+          "teeth_grit",
+          "open_oval_upper_teeth_tongue",
+          "round_O_cavity",
+          "wide_scream",
+          "smirk"
+        ],
+        "facial_hair_clearance": "Mustaches/beards sit cleanly above upper lip jaw cavity"
+      },
+      "5_eye_brow_and_silent_character_reactions": {
+        "speaker_eyes": "Tracked pupils inside sclera + squint half-lid + pinpoint shock",
+        "silent_other_character_behavior": "Amu chin-hold, chest-clutch, 35-deg neck look-up, or side-eye camera glance"
+      },
+      "6_camera_framing_and_inserts": {
+        "shot_sequence_pattern": "Wide establishing -> Speaker medium -> Reaction CU -> Tight comedy insert",
+        "punch_in_zoom_scale": "1.8x-2.8x straight cuts"
+      },
+      "7_audio_voice_and_sfx": {
+        "voice_archetypes": [
+          "Sassy US Mom",
+          "Expressive Hyper Kid",
+          "Custom Guest Pitch"
+        ],
+        "sfx_triggers": [
+          "Pose whoosh",
+          "Boing crane",
+          "Roast thud / record-scratch"
+        ]
+      },
+      "8_environment_and_props": {
+        "situations": [
+          {
+            "situation_tag": "hospital_reception_lobby",
+            "set_name": "Hospital Maternity Lobby",
+            "layout_zones": "Green couch left, glass curtain wall center, doctor standing right beside reception counter",
+            "palette_wall_floor_sky": "#cbe9ed glass panes / #5a6d75 floor",
+            "signature_props": [
+              "glass mullions",
+              "pendant lights",
+              "green sofa",
+              "tan handbag",
+              "clipboard"
+            ]
+          }
+        ],
+        "ground_plane_rule": "Flat walkable floor Y line with subtle contact shadow; desks/sofas layer cleanly over lower limbs"
+      },
+      "measured_metrics": {
+        "audio": {
+          "id": "SPqijCk_aw8",
+          "mean_volume_db": -16.1,
+          "max_volume_db": 0.0,
+          "analyzed_sec": 95.1,
+          "silence_count": 10,
+          "silence_pct": 3.2,
+          "median_pause_sec": 0.17,
+          "max_pause_sec": 1.42,
+          "speech_burst_count": 195,
+          "median_speech_burst_sec": 0.18,
+          "bass_sfx_hits_per_min": 862.2,
+          "pitch_f0_p25_hz": 211.9,
+          "pitch_f0_median_hz": 262.3,
+          "pitch_f0_p75_hz": 333.3
+        },
+        "cuts": {
+          "id": "SPqijCk_aw8",
+          "analyzed_sec": 95.0,
+          "total_cuts": 79,
+          "cuts_per_min": 49.9,
+          "cuts_first_5s": 3,
+          "cuts_first_10s": 8,
+          "shot_min_sec": 0.33,
+          "shot_p25_sec": 0.54,
+          "shot_median_sec": 0.94,
+          "shot_p75_sec": 1.62,
+          "shot_max_sec": 5.0,
+          "first_10_cut_times": [
+            0.67,
+            2.29,
+            4.71,
+            7.42,
+            8.08,
+            8.67,
+            9.17,
+            9.58,
+            11.62,
+            12.29,
+            14.67,
+            15.96
+          ]
+        },
+        "captions": {
+          "id": "SPqijCk_aw8",
+          "type": "9:16 Short (Hospital)",
+          "resolution": "720x1280",
+          "caption_top_pct": 62.0,
+          "caption_bottom_pct": 94.6,
+          "caption_center_pct": 78.3,
+          "caption_height_pct": 32.7,
+          "highlight_hex_sample": "#e19d64"
+        },
+        "hook_title": {
+          "id": "SPqijCk_aw8",
+          "title": "The baby wasn’t ready for this 💀😂",
+          "aspect": "1080x1920",
+          "duration_sec": 95
+        }
+      }
+    }
+  ],
+  "research_files": {
+    "1_audio_timing": "data/research_1_audio.json",
+    "2_cut_rhythm": "data/research_2_cuts.json",
+    "3_captions_safezone": "data/research_3_captions.json",
+    "4_lipsync_cadence": "data/research_4_lipsync.json",
+    "5_hooks_titles": "data/research_5_hooks_titles.json",
+    "playbook": "data/RESEARCH_MASTER_PLAYBOOK.md",
+    "env_situations": "data/ENV_SITUATIONS.md"
+  },
+  "research_visual_sheets": [
+    "data/ref_sheets/RESEARCH_1_AUDIO_TIMING.jpg",
+    "data/ref_sheets/RESEARCH_2_CUT_RHYTHM.jpg",
+    "data/ref_sheets/RESEARCH_3_CAPTIONS_SAFEZONE.jpg",
+    "data/ref_sheets/RESEARCH_4_LIPSYNC_EYES_CADENCE.jpg",
+    "data/ref_sheets/RESEARCH_5_HOOK_FRAMES_TITLES.jpg",
+    "data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg",
+    "data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg",
+    "data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg"
+  ]
+}

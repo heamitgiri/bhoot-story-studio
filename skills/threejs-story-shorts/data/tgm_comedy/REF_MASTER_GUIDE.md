@@ -1,0 +1,30 @@
+# Reference Video DNA Master Library
+
+Whenever you share new reference video URLs (Shorts or long compilations), every video gets analyzed and appended to [ref_library.json](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_library.json) following the 8-Bucket schema in [ref_dna_schema.json](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_dna_schema.json), with HD cropped sheets saved inside `data/ref_sheets/<video_id>/`.
+
+- **Viral Comedy Playbook (All 5 Measured Benchmarks):** [RESEARCH_MASTER_PLAYBOOK.md](file:///Users/amitkumar/Tgm%20Cartoon/data/RESEARCH_MASTER_PLAYBOOK.md)
+  - Audio & Silence Timing: [RESEARCH_1_AUDIO_TIMING.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/RESEARCH_1_AUDIO_TIMING.jpg) ([research_1_audio.json](file:///Users/amitkumar/Tgm%20Cartoon/data/research_1_audio.json))
+  - Cut Rhythm Barcode: [RESEARCH_2_CUT_RHYTHM.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/RESEARCH_2_CUT_RHYTHM.jpg) ([research_2_cuts.json](file:///Users/amitkumar/Tgm%20Cartoon/data/research_2_cuts.json))
+  - Captions & Safe Zones: [RESEARCH_3_CAPTIONS_SAFEZONE.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/RESEARCH_3_CAPTIONS_SAFEZONE.jpg) ([research_3_captions.json](file:///Users/amitkumar/Tgm%20Cartoon/data/research_3_captions.json))
+  - 24fps Lip-Sync & Blink Strip: [RESEARCH_4_LIPSYNC_EYES_CADENCE.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/RESEARCH_4_LIPSYNC_EYES_CADENCE.jpg) ([research_4_lipsync.json](file:///Users/amitkumar/Tgm%20Cartoon/data/research_4_lipsync.json))
+  - 0.0s Frame-1 Hooks & Titles: [RESEARCH_5_HOOK_FRAMES_TITLES.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/RESEARCH_5_HOOK_FRAMES_TITLES.jpg) ([research_5_hooks_titles.json](file:///Users/amitkumar/Tgm%20Cartoon/data/research_5_hooks_titles.json))
+- **16 Situation-Wise Environments Atlas:** [ENV_SITUATIONS.md](file:///Users/amitkumar/Tgm%20Cartoon/data/ENV_SITUATIONS.md) ([MASTER_ENVIRONMENTS_BY_SITUATION.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg))
+- **Master Guest Characters Batch 2:** [MASTER_NEW_CHARS_BATCH2.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/MASTER_NEW_CHARS_BATCH2.jpg)
+- **Master Slapstick & Walk Rig Highlights:** [MASTER_RIG_ACTION_HIGHLIGHTS.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/MASTER_RIG_ACTION_HIGHLIGHTS.jpg)
+
+## Indexed Reference Videos (13 Total)
+| Video ID | Orientation & Dur | Title | Primary Situations & Key Cast / Rig Notes | Overview Sheet |
+|---|---|---|---|---|
+| `D1tXWcWefLQ` | 1080x1920 (`1244s`) | *HER HUGE CHEST COULDN'T SURVIVE THE ROAST!* | Living Room, Bus Stop, Park Gazebo, Divorce Office, Principal Desk · Giant Chest Grandma, Potbelly Elf Kid, Giant Dad, Reaper, Torn Singlet | [D1tXWcWefLQ sheets](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/D1tXWcWefLQ) |
+| `Z7b6HUk9Sj0` | 1080x1920 (`769s`) | *Her baby is so ugly she had to return it* | Hospital Lobby, Bus Stop, Park Gazebo, Cafe Patio · Giant-Chest Pink Lady, Bearded Hairy Lady, Old White Grandpa, Fat Cop | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/Z7b6HUk9Sj0/overview.jpg) |
+| `PxzGG2WAF_4` | 1080x1920 (`545s`) | *Even the devil couldn't handle this raost* | Hell Underworld, Haunted House Stairs, Bus Stop · Red Devil, Sheet Ghost, Big-Ears Bow Girl, Baseball Bat Mom | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/PxzGG2WAF_4/overview.jpg) |
+| `LWaPbAg_b9M` | 1080x1920 (`484s`) | *Most Aggressive Roast of all Time* | Wedding Church Altar, Divorce Office, Suburban Street Cars · 9-Ft Skinny Giraffe Guy, Pink-Hair Glam Dress Girl | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/LWaPbAg_b9M/overview.jpg) |
+| `PtQvET0G0zc` | 1080x1920 (`568s`) | *This Roast Went Too Far* | Sunset High-Rise Cafe, Kid Bedroom Selfie, NYC Taxi Street, Waterfront Bridge · Selfie Phone Amu, Horned Devil, Teeth Girl | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/PtQvET0G0zc/overview.jpg) |
+| `qmW_iAlD208` | **1280x720** (`1938s`) | *PREPARE FOR NON-STOP LAUGHTER* | Dining Table, Kitchen Stove/Fridge, Tiled Bathroom, Classroom Chalkboard · High-Knee Stomp Walk, Pregnant Mom | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/qmW_iAlD208/overview.jpg) |
+| `Jub8i1P3Yvc` | **1280x720** (`268s`) | *HOW ARE BABIES MADE / FUNNY AMU* | Two-Chair Patio Window Study (16:9) · Dad Chair-Topple Faint, Floor Slam & Neck-Rub Recovery | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/Jub8i1P3Yvc/overview.jpg) |
+| `Jt3QlF8ka-I` | 1080x1920 (`85s`) | *When kids look like grandparents* | Scenic City Park Trees · Wrinkled Grandma-Faced Girl & Grandpa-Faced 7yo Boy | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/Jt3QlF8ka-I/overview.jpg) |
+| `fxmgAS0nP5Q` | 1080x1920 (`93s`) | *They picked the wrong person to mess with!* | Living Room Sofa · Fat Bursting-Belly Cop w/ Handcuffs, Skeleton Frail Bald Old Man | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/fxmgAS0nP5Q/overview.jpg) |
+| `9wd_BvcV_bg` | 1080x1920 (`92s`) | *Her confidence did not survive* | Red-Brick Sidewalk Cafe Awning · Ancient 90yo Hunched Cane Grandma, Seated Cop | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/9wd_BvcV_bg/overview.jpg) |
+| `7BOvi_wFaB0` | 1080x1920 (`92s`) | *She came for a makeover...* | Plastic & Reconstructive Surgery Clinic · Botched Pink-Bun Lady w/ Misaligned Eyes | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/7BOvi_wFaB0/overview.jpg) |
+| `6WPzA3tCQR4` | 1080x1920 (`85s`) | *She walked in confident, big mistake* | Living Room Sofa · Bearded Hairy-Chest Pink-Shirt Woman | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/6WPzA3tCQR4/overview.jpg) |
+| `SPqijCk_aw8` | 1080x1920 (`95s`) | *The baby wasn't ready for this* | Hospital Maternity Lobby · Chubby Pink-Bun Mom, Mustache Baby, Bald Lab-Coat Doctor | [overview.jpg](file:///Users/amitkumar/Tgm%20Cartoon/data/ref_sheets/SPqijCk_aw8/overview.jpg) |

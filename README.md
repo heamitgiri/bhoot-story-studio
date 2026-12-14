@@ -1,53 +1,18 @@
-# Bhoot Story Studio (Windows PC + Antigravity IDE)
+# US Comedy 2D Cutout Studio (v2.1.0 — Blender 5.3 GP v3)
 
-Ek folder, ek plugin. Ye Windows PC par Antigravity IDE me (aur Gemini CLI / Mac / Linux par bhi) Indian bhoot ki kahani aur gaon ki kahani wale videos banata hai: three.js ink-style characters, chalne-ghoomne wala motion engine, chalta hua background (battakh, paani, panchhi, dhuaan), Hindi awaaz (ai33.pro) aur Hinglish captions.
+Clean, self-contained **Blender 5.3 Grease Pencil v3 2D Cutout** studio plugin for US Comedy Shorts (`9:16`) & Long (`16:9`) episodes.
 
-## 1. Setup (sirf ek baar, har naye PC par)
-1. Ye zip kahin bhi extract karo, jaise `D:\bhoot-story-studio`.
-2. **`SETUP-WINDOWS.bat` par double-click karo.** Ye apne aap ye sab karta hai:
-   - winget se **Node.js LTS, Python 3.12, FFmpeg, Google Chrome** install karta hai (jo pehle se hai use chhod deta hai)
-   - Python ki libraries **numpy, pillow** install karta hai, aur Hindi text ke liye `PYTHONUTF8=1` set karta hai
-   - engine ke liye `npm install` chalata hai, aur caption ka free font (Poppins Black) download karta hai
-   - **ai33.pro API key** poochta hai. Type karte waqt key dikhti nahi, aur sirf `%USERPROFILE%\.ai33_key` me save hoti hai jise sirf aapka Windows user padh sakta hai
-   - ek test frame render karke dikhata hai ki sab chal raha hai
-3. Agar koi tool install hone ke baad message aaye ki "PATH par nahi mila", to window band karke `SETUP-WINDOWS.bat` dobara chalao.
-4. Agar winget nahi mila, to Microsoft Store se "App Installer" install karo.
+## Stack & Engine (`skills/threejs-story-shorts/engine/blender2d/`)
+- **Core & QC (`cutout_core.py`, `bx_gp.py`, `pixel_qc.py`):** GP v3 modular part builder, Toon Boom-style `Auto-Patch` joints (`360°` `_Ink` behind `_Fill`), `ShoulderBridge` masking, `1:1` circular sockets (`arm_sleeve_axis_qc`), movable skirt/shorts exit safety (`garment_limb_exit_qc`), `comedy_physics_qc`, `female_bust_qc`, `tgm_snap_pose`, and post-render MP4 OpenCV pixel audit (`post_render_video_qc`).
+- **Locked Cast Assets (`assets/`):** `mom_cutout_rigged.blend`, `son_cutout_rigged.blend`, `ernie_cutout_rigged.blend`, `mamaruby_cutout_rigged.blend`.
+- **Audio (`tts_us.py`, `ai33sfx.py`, `music.py`, `mix_audio.py`):** US English `ai33.pro eleven_v3` with STT QC + `on-2s` RMS lip-sync + comedy SFX + ducked `-14 LUFS` BGM mix (`NO` subtitles by default unless `--captions`).
+- **Reference DNA (`data/tgm_comedy/`):** 13-video TGM pacing (`35–72 cuts/min`, `0.00s` hook), environment situations (`ENV_SITUATIONS.md`), and visual `sheets/*.jpg`.
 
-> Key kabhi bhi Antigravity ke chat me paste mat karna. Agent ko key ki zaroorat nahi padti; scripts file se khud padh lete hain.
+## Quick Commands (Antigravity)
+- **`studio-setup`** — Check Blender 5.x, FFmpeg, Python (`numpy`, `PIL`, `cv2`), and `~/.ai33_key`, plus run a quick Blender GP v3 test frame.
+- **`studio-demo`** — Render & QC a crisp 3s rigged 2D Cutout motion demo MP4.
+- **`naya-video`** — Full 5-gate flow: (1) Format (Long/Short) -> (2) 10 scored comedy ideas -> (3) Script + 0.5s Joke-QC + Shot Plan -> (4) Environment + Exaggerated Character Sheets -> (5) Build, multi-pose + post-video QC, deliver one part at a time.
+- **`studio-qc`** — Full Blender + OpenCV post-video QC & 2x zoom strip audit.
+- **`studio-update`** — Pull latest updates from GitHub without touching `~/.ai33_key`.
 
-## 1B. Team Auto-Update via GitHub + Antigravity Chat Box
-- **Owner (Mac):** Plugin update karne ke baad bas `bash work/publish_plugin.sh "update message"` chalayein (`GitHub` par push ho jayega).
-- **Employees (Antigravity Chat Box se sab automatic):**
-  1. **Day-1 First Setup (Ek Baar):** Naya employee Antigravity chat mein `https://github.com/heamitgiri/bhoot-story-studio.git` clone karke `INSTALL-ANTIGRAVITY-PLUGIN.bat` + `SETUP-WINDOWS.bat` + pehla video project banwayega (`studio-setup`).
-  2. **Roz Update Lene Ke Liye:** Jab bhi owner bole *"update aa gaya hai"*, employee Antigravity chat box mein bas likhega: **`git se plugin update le lo`** (`studio-update` skill khud `git pull` + plugin refresh + optional project engine sync kar degi, bina `.ai33_key` ya `node_modules` ko chhede!).
-
-## 2. Antigravity me chalana
-1. Antigravity kholo -> **Open Folder** -> ye `bhoot-story-studio` folder chuno.
-2. Agent chat me likho:
-   - `/setup` - check karta hai ki sab installed hai aur ek test frame banata hai
-   - `/demo` - 27 second ka Bengal gaon wala demo video (motion engine aur chalta background)
-   - `/naya-video` - poora flow: 10 story ideas -> aap ek chuno -> character sheet (aapki approval) -> poori story (approval) -> environment sheets (approval) -> awaaz -> scenes -> QC -> final video
-   - `/qc` - kisi bhi video ka poora zoom QC
-3. Saare videos `videos\<naam>\` me bante hain.
-
-## 3. Folder me kya hai
-| path | kaam |
-|---|---|
-| `SETUP-WINDOWS.bat`, `setup\setup.ps1` | Windows ka installer (Mac/Linux ke liye: `setup/setup.sh`) |
-| `.agents\skills\threejs-story-shorts\` | skill: `SKILL.md` (chhota naksha), `references\full-skill.md` (saare niyam aur QC), `engine\studio\` (render engine), `scripts\` (naya project, freshness gate) |
-| `.agents\rules\studio-rules.md` | hamesha lagu rehne wale niyam (key ki suraksha, Hinglish, QC) |
-| `.agents\workflows\` | `/setup`, `/demo`, `/naya-video`, `/qc` |
-| `AGENTS.md`, `GEMINI.md` | agent ke liye guide (Antigravity / Gemini CLI) |
-| `videos\` | aapke video projects |
-
-## 4. Purana Antigravity version
-Agar skills ya workflows nahi dikhte, to purane version shayad `.agent\` folder dhoondhte hain. Tab `.agents` folder ki ek copy `.agent` naam se bana do.
-
-## 5. Gemini CLI ya Claude Code me
-Gemini CLI: `.agents\skills\threejs-story-shorts` folder ko `~/.gemini/skills/` me copy karo. Claude Code: same folder ko `~/.claude/skills/` me copy karo, aur `SKILL.md` ki jagah `references/full-skill.md` ka naam `SKILL.md` kar do.
-
-## Windows pe dikkat aaye to
-1. Zip ko pehle **Extract All** karo; zip ke andar se `.bat` mat chalao. Folder chhote path pe rakho, jaise `C:\BhootStudio`.
-2. "Windows protected your PC" aaye to **More info -> Run anyway**.
-3. Plugin: `INSTALL-ANTIGRAVITY-PLUGIN.bat` double-click karo, phir Antigravity band karke dobara kholo. Tools + key: `SETUP-WINDOWS.bat`.
-4. Kuch fail ho to Desktop pe `bhoot-setup-log.txt` (ya `bhoot-plugin-install-log.txt`) banega. Wo file ya screenshot bhejo (isme key nahi hoti).
+> API key stays strictly in `~/.ai33_key` (Mac/Linux) or `%USERPROFILE%\.ai33_key` (Windows). Never paste or print it in chat.

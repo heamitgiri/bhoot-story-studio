@@ -1,0 +1,95 @@
+{
+  "notes": "Y-band % and color samples measured directly from full-res video frames.",
+  "videos": [
+    {
+      "id": "fxmgAS0nP5Q",
+      "type": "9:16 Short (Cop)",
+      "resolution": "720x1280",
+      "caption_top_pct": 62.0,
+      "caption_bottom_pct": 90.8,
+      "caption_center_pct": 76.4,
+      "caption_height_pct": 28.9,
+      "highlight_hex_sample": "#6aa4e7"
+    },
+    {
+      "id": "SPqijCk_aw8",
+      "type": "9:16 Short (Hospital)",
+      "resolution": "720x1280",
+      "caption_top_pct": 62.0,
+      "caption_bottom_pct": 94.6,
+      "caption_center_pct": 78.3,
+      "caption_height_pct": 32.7,
+      "highlight_hex_sample": "#e19d64"
+    },
+    {
+      "id": "7BOvi_wFaB0",
+      "type": "9:16 Short (Clinic)",
+      "resolution": "720x1280",
+      "caption_top_pct": 62.0,
+      "caption_bottom_pct": 95.9,
+      "caption_center_pct": 78.9,
+      "caption_height_pct": 34.0,
+      "highlight_hex_sample": "#cc640c"
+    },
+    {
+      "id": "9wd_BvcV_bg",
+      "type": "9:16 Short (Patio)",
+      "resolution": "720x1280",
+      "caption_top_pct": 64.9,
+      "caption_bottom_pct": 80.9,
+      "caption_center_pct": 72.9,
+      "caption_height_pct": 16.0,
+      "highlight_hex_sample": "#cdb88b"
+    },
+    {
+      "id": "Jt3QlF8ka-I",
+      "type": "9:16 Short (Park)",
+      "resolution": "720x1280",
+      "caption_top_pct": 76.0,
+      "caption_bottom_pct": 78.3,
+      "caption_center_pct": 77.1,
+      "caption_height_pct": 2.3,
+      "highlight_hex_sample": "#97dce6"
+    },
+    {
+      "id": "6WPzA3tCQR4",
+      "type": "9:16 Short (Sofa)",
+      "resolution": "720x1280",
+      "caption_top_pct": 79.8,
+      "caption_bottom_pct": 82.5,
+      "caption_center_pct": 81.2,
+      "caption_height_pct": 2.7,
+      "highlight_hex_sample": "#92dfe7"
+    },
+    {
+      "id": "D1tXWcWefLQ",
+      "type": "9:16 Comp (Street)",
+      "resolution": "1080x1920",
+      "caption_top_pct": 62.0,
+      "caption_bottom_pct": 90.8,
+      "caption_center_pct": 76.4,
+      "caption_height_pct": 28.9,
+      "highlight_hex_sample": "#9edfd7"
+    },
+    {
+      "id": "Jub8i1P3Yvc",
+      "type": "16:9 Wide (Study)",
+      "resolution": "1280x720",
+      "caption_top_pct": 61.9,
+      "caption_bottom_pct": 95.8,
+      "caption_center_pct": 78.9,
+      "caption_height_pct": 34.0,
+      "highlight_hex_sample": "#cd82cf"
+    },
+    {
+      "id": "qmW_iAlD208",
+      "type": "16:9 Comp (Yard)",
+      "resolution": "1280x720",
+      "caption_top_pct": 61.9,
+      "caption_bottom_pct": 95.8,
+      "caption_center_pct": 78.9,
+      "caption_height_pct": 34.0,
+      "highlight_hex_sample": "#d881fe"
+    }
+  ]
+}

@@ -1,20 +1,17 @@
 ---
 name: region-environment
-description: Step-by-step region background/environment design - photo references, region style card, composed ink plate (day/night), stage calibration and clear zones, live mode + ambient life, ref compare and zoom QC, then approval. Use for every new region or new set in a Bhoot Story Studio video.
+description: Blender 5.3 GP v3 multi-plane 2D Cutout comedy sets, furniture & bone-parented props (using STUDIO/data/tgm_comedy/ENV_SITUATIONS.md + double_line_qc + seatContactQC).
 ---
-# Region environment (step by step)
-STUDIO = the `threejs-story-shorts` skill folder next to this skill folder (`../threejs-story-shorts/`, relative to this SKILL.md); resolve it to an absolute path. Windows: `python` / PowerShell; Mac/Linux: `python3` / bash. Hinglish with the user.
-Rules: `STUDIO/references/full-skill.md` sections 4r (pipeline), 4q/4p/4o (feel rules), 4k, 4s (stage + clear zones), 4z-c (ambient life), 4z-s (anti-formula layout variety). NEVER copy another region's furniture layout (`bangla.js`/`kerala.js`/`konkan.js` left-house + center-tree + right-landmark pattern is banned from repeating — pick a fresh `layout_archetype`: `stepped-ghat-waterfront`, `mountain-terrace-slope`, `diagonal-bazaar-street`, `interior-courtyard-verandah`, `desert-dune-haveli`, `railway-crossing-mist`, `forest-shrine-trail`).
+# Environment & Props Design (Blender 5.3 GP v3)
+STUDIO = the `threejs-story-shorts` skill folder (`../threejs-story-shorts/` relative to this SKILL.md). Hinglish with the user.
 
-1. **Refs**: `python STUDIO/scripts/refpull.py refs/<region> "<region> village" "<region> village house" "<region> pond/river/field" ...`. Look at every sheet. Refs are for study only: never trace or ship them.
-2. **Style card** `STUDIO/data/regions/<region>.md`: land + light, roof and wall types, trees, water, props, people's things, DON'Ts, horror cues, AND chosen `layout_archetype`. Reuse a card only if changing its spatial camera/stage layout for the new story.
-3. **Plate**: one composed 16x9 (or multi-set courtyard/interior + outdoor) plate in its own file with times (`din`, `bikel`, `raat`), the 6 feel rules (depth fade, leading line, one light, a framing element...) and 6-8 must-have elements from the card arranged in the NEW `layout_archetype` (never house-left + tree-mid + small-shrine-right again!).
-3B. **Reference Richness Pass (`4z-u` — never flat or empty!):** From your photo refs, add lived-in surface details & authentic village props (never blocking doorways/walkways):
-    - Individual masonry courses/mortar lines + subtle plaster wear + roof-tile course lines/moss/ridge caps;
-    - Real everyday props from refs (earthen *matka*/brass pots on verandah edge, parked bicycle or wooden *charpai* cot beside wall, clothesline drying saree/gamchha, threshold *rangoli*/*alpona* + warm door spill light, road gravel pebbles & broken grass edge tufts);
-    - Foreground framing depth (overhanging corner tree branch/leaves top-left/top-right casting soft depth) and distant ridge atmospheric haze.
-4. **Stage**: a `<REGION>_STAGE` with personH calibrated on the plate's own doors, shots (wide = EMPTY, plus medium/close framings), a ground shape, a water shape, and clear zones (walkway, door...) wired with `o.mark()` + `clearZoneQC`.
-5. **Live mode**: `draw<Region>(g, { live: true })` leaves out everything that moves. Add a parts drawer + a LIVE spec (water shape, animals, smoke source, near plant to sway, sky band) and wire `ambient()`.
-   With no water, use other life: goats, cloth in the wind, a bullock tail, falling leaves.
-6. **Ref compare** `<region>_ref_compare.jpg` (6 refs on top, plate below). Would a local say "haan, ye hamara gaon hai"?
-7. Render day + night + a scale check with characters. Do zoom QC and a human-eye pass (paths and doors clear, nothing floating). Then show the **rendered images directly in the chat box** (`![caption](/abs/path)`) and WAIT for approval or fixes.
+1. **Pick & Customize Set (`STUDIO/data/tgm_comedy/ENV_SITUATIONS.md` + `sheets/MASTER_ENVIRONMENTS_BY_SITUATION.jpg`):**
+   Build suburban kitchens, diners, living rooms, clinics, sidewalks, classrooms, or courts directly in **Blender 5.3 GP v3** (`use_lights=False`, `view_transform='Standard'`), with lived-in details matching character ink weights and `MULTIPLY` cel shadows.
+2. **Multi-Plane `Y`-Depth Layering (`no two-lining`):**
+   - `BG_Back` (`Y >= +1.50`), `BG_Mid_Furniture` (`Y >= +0.80`), `Env_GroundShadows` (`Y = +0.10`), `Actors` (`Y = 0.00..-0.25`), `FG_Props` (`Y <= -0.45`).
+   - Use `cutout_core.add_occluded_subpart()` on layered sofas, counters, plates, food items, and doors so background furniture strokes never bleed through foreground cushions/tabletops (`run_verdict_qc` + `pixel_qc.run_pixel_suite`).
+3. **Interactive Props (`parent_type='BONE'`):**
+   Every held or passed prop (plates, phones, belts, donuts, tickets) is a separate GP object parented to the actor's `hand.{side}` bone (`floor_and_prop_contact_qc` `<= 45mm` grip lock).
+4. **`seatContactQC` Alignment:**
+   Seated pelvis/hip baseline MUST sit flush (`0 px` gap) inside/on chair cushions or sofa seats — never floating backward above the cushion! Chairs only tilt/break on physical impact frames.
+5. **Embed Environment + Scale Sheet in Chat:** Render wide/medium scale stills with actors + `2x` prop/seat crops and embed PNGs directly in chat (`![caption](/abs/path)`) for approval.

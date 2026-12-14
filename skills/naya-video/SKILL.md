@@ -1,26 +1,20 @@
 ---
 name: naya-video
-description: Make a NEW bhoot ki kahani / Indian village story video with the full studio flow - 10 scored ideas, user picks, character sheet, story and environment approvals, ai33 voices, motion-engine scenes, zoom QC, final video. Use when the user wants a new story video, Short or long video.
+description: Make a NEW US Comedy animated video end to end in Blender 5.3 GP v3 2D Cutout (locked cast + exaggerated guest rigs, Joke-QC, multi-plane sets, ai33.pro eleven_v3 US audio/SFX, multi-pose + post-video OpenCV QC, no subtitles default).
 ---
-# Naya video - full flow
-STUDIO = the `threejs-story-shorts` skill folder, which sits next to this skill folder (`../threejs-story-shorts/`, relative to this SKILL.md). Resolve it to an absolute path first and use that path in every command below. Windows: use `python` (or `py`) and PowerShell. Mac/Linux: use `python3` and bash. Talk to the user in Hinglish. NEVER read, print or ask for the ai33 key: only test whether `~/.ai33_key` exists.
-First read `STUDIO/SKILL.md`, then the sections of `STUDIO/references/full-skill.md` that each step names.
+# Naya video - US Comedy Blender 2D Cutout Flow
+STUDIO = the `threejs-story-shorts` skill folder (`../threejs-story-shorts/`, relative to this SKILL.md). Hinglish with the user. NEVER read, print, or ask for `~/.ai33_key`.
+First read `STUDIO/SKILL.md` and `STUDIO/data/tgm_comedy/RESEARCH_MASTER_PLAYBOOK.md` (`+ STUDIO/references/full-skill.md` for Blender 2D QC gates).
 
-1. Do the setup checks (`studio-setup` step 1). Ask the user: **Long video (16:9, in parts)** or **Short (9:16, ~60 s)**? WAIT for their choice. Make the project with new_project
-   (see `studio-demo` step 2) under `videos/<name>`, and work inside it.
-2. **Ideas:** First run `python STUDIO/scripts/randomize_story.py --pitches 10` so every single concept is genuinely **randomized** across non-repeating axes (`intro_mode`, `plot_engine`, `opening_type`, `ending_type`, `layout_archetype`, `entity`, `region`, `time_of_day`). Notice some ideas have **NO intro** (`none_cold_open`), some have a **2D animated scenic intro** (`2d_scenic_drift`: moving clouds + flapping birds in `ambient.js`), and rare ones have a biome-matched 3D intro.
-   Web-search the folklore entities first. Show the 10 scored ideas table (showing Intro Style, Plot Engine, Opening & Ending) and WAIT for the user's pick/idea.
-3. Write **plan.json** (all anti-formula fields in `STUDIO/data/plan_template.json`: `intro_mode`, `plot_engine`, `opening_type`, `ending_type`, `layout_archetype`, `intro_visual`, cast, region, settings, structure, hook, twist, human_choices). `python STUDIO/scripts/freshness.py plan.json` must PASS.
-4. **Narration Script & Shot Plan (BEFORE sheets):** Write the full Hindi/Hinglish narration script + scene-by-scene shot plan. WAIT for user approval or changes.
-5. **Environments + Characters (show images directly in the chat box):**
-   - Follow `region-environment` step by step (`refs -> style card -> plate -> stage -> live mode -> ref compare -> QC`) AND `character-design` step by step (`refs -> people card -> drape notes -> face kit -> build -> gates -> turnaround -> ref compare -> zoom QC`).
-   - Show the **environment + character images right inside the chat box** (`![caption](/abs/path)`) so the user can approve them or flag any mistakes to fix before locking.
-6. Split the approved video into **parts** (`STUDIO/references/long-video-craft.md` for long videos, or logical parts/acts when requested); every later step runs **one part at a time** for user review.
-7. Make the **voices** for the current part: script json -> `python tts.py script.json <tag>`. Fix every CHECK BY EAR line.
-8. Build the **scenes** on the pattern of `src/autodemo.js`:
-   - `placeFigure` + `checkPlacement`;
-   - `actor()` walks, turns and gestures, timed from the timeline;
-   - `ambient()` for the background;
-   - a captions overlay, and an empty wide shot.
-9. Run the **QC loop** (`studio-qc`, incl. foot/ankle zoom + 14-frame walk/turn strips) until clean, then render, add music, mix and mux (see `studio-demo` step 7, ~-14 LUFS). Share the finished part (and key QC stills in chat) for user approval before starting the next part.
-10. Send the final video and the upload checklist from `STUDIO/references/youtube-policy.md`. Run `python STUDIO/scripts/freshness.py plan.json --register`, and save any new user rule into `STUDIO/references/full-skill.md`.
+## Interactive 5-Gate Flow (stop at each approval gate)
+1. **Format choice:** Quick-check Blender/FFmpeg/`~/.ai33_key` (`studio-setup`) + ask: **Long video (16:9, in parts)** or **Short (9:16, ~60 s)**? WAIT for pick.
+2. **10 Scored US Comedy Ideas:** Pitch 10 punchy US comedy premises reusing locked cast (**Mom, Son, Big Ernie, Mama Ruby**) + funny exaggerated new guest characters (waiters, cops, teachers, neighbors), stating each episode's *aada-tedha* physical distortion/crack, 0.5 s instant joke payoff, and set (`STUDIO/data/tgm_comedy/ENV_SITUATIONS.md`). Invite custom user ideas too. WAIT for pick.
+3. **Full Script, Shot Plan & Joke-QC (BEFORE sheets):**
+   - Write US English dialogue script (`0.00 s` instant cold hook, no black fade-in) + scene-by-scene shot plan (`0.75–1.5 s` cuts, silent-partner acting beats, tight macro joke-zoom beats).
+   - Run **Joke-QC** (`4z-v`: 0.5 s decode test, natural spoken phrasing, zero AI clichés) before showing script -> WAIT for approval.
+4. **Environments + Pre-Rig Character Sheets -> Rig Proof (embed images directly in chat):**
+   - Build sets (`region-environment`: Blender GP v3 multi-plane `Y`-sorted stages + `parent_type='BONE'` props + `seatContactQC`) and NEW characters (`character-design`: inspect `STUDIO/data/tgm_comedy/sheets/MASTER_*.jpg`, `Auto-Patch` 360° joints, `ShoulderBridge`, `1:1` circular sleeve, `comedy_physics_qc` / `female_bust_qc`, thin ink `0.0020/0.0014`, pre-rig exploded + swap sheet).
+   - Show actual PNGs + `2.5x` zoom strips directly in chat (`![caption](/abs/path)`) for approval/fixes, then lock `.blend` rig after `garment_limb_exit_qc`.
+5. **Voice, SFX & Part-by-Part Render + Post-Video QC (`studio-qc`):**
+   - Generate US English dialogue with `STUDIO/engine/blender2d/tts_us.py` (`ai33.pro eleven_v3` + STT QC + `on-2s` RMS lip-sync), SFX via `ai33sfx.py`, music via `music.py`, and mix `-14 LUFS` via `mix_audio.py`.
+   - Render Blender scenes (`--python-exit-code 1`, `tgm_snap_pose` 2–3f snaps, NO subtitles unless `--captions`), pass `garment_limb_exit_qc(rig, frames=...)` + `pixel_qc.post_render_video_qc(mp4_path)` + visual contact/zoom inspection, and deliver **one part at a time**!

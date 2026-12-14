@@ -1,6 +1,6 @@
 {
   "name": "bhoot-story-studio",
-  "version": "1.0.0",
-  "description": "Indian folk-horror and village story videos made in code: three.js ink-style characters, motion engine (no sliding/floating), moving backgrounds, ai33.pro Hindi voices, Hinglish captions, full zoom QC. Windows, Mac, Linux.",
+  "version": "2.1.0",
+  "description": "Blender 5.3 Grease Pencil v3 2D Cutout US Comedy Animation Studio: Y=0 modular cutout rigs, Auto-Patch joints, 1:1 circular sleeves, garment-stress physics, multi-pose & post-video OpenCV QC, ai33.pro eleven_v3 US voices + lip-sync + SFX/BGM mix.",
   "logo": "assets/logo.svg"
 }

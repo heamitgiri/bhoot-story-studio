@@ -1,0 +1,99 @@
+{
+  "$schema_version": "1.0",
+  "purpose": "Standard 8-Bucket Video-DNA extraction format so any pasted reference video link captures full Story, Concept-Exaggerated Characters, Rig Motion/Walk Physics, Lip-Sync, Eye Reactions, Camera Inserts, Audio, and Sets.",
+  "buckets": {
+    "1_story_hook_dna": {
+      "hook_0_to_3s": "string — immediate visual/roast hook in opening frames",
+      "story_arc": "array of beats [setup, roast_escalation, twist, ending_tag]",
+      "comedy_style": "string — e.g. 0.5s punchy everyday US visual roast / slapstick / family banter",
+      "avg_words_per_line": "number",
+      "avg_cut_seconds": "number",
+      "punchline_pause_sec": "number — beat hold before/after joke"
+    },
+    "2_characters_concept_exaggeration": {
+      "main_fixed_cast": ["array of core recurring anchors (e.g. mom, amu, dad)"],
+      "guests": [
+        {
+          "name": "string",
+          "role_in_story": "string — why this character exists in this script",
+          "joke_to_anatomy_hook": "string — exact physical gag matching spoken roast line",
+          "exaggeration_ratios": {
+            "head_scale": "number (1.0 normal, 2.0+ melon head)",
+            "chest_or_bust": "string/number (normal | oversized_curved)",
+            "belly_out": "string/number (flat | potbelly_over_belt | saggy_torn_vest)",
+            "neck_style": "string (normal | toothpick_elastic)",
+            "legs_and_ankles": "string (normal | stick_legs | tree_trunk)",
+            "shoe_scale": "number / style (curled_elf | giant_sneaker | loafer)",
+            "scale_vs_kid": "number (e.g. 2.5 for towering adult)"
+          },
+          "visual_palette_and_outfit": "string",
+          "hair_and_props": "string"
+        }
+      ],
+      "art_style": "string — outline weight, shading mode (flat/cel/ink-hatch), palette saturation"
+    },
+    "3_rig_joints_walk_and_funny_physics": {
+      "bone_hierarchy": "string — cutout layer stack + pivot overlap strategy",
+      "walk_run_cycle": {
+        "stride_style": "string — e.g. scissor_legs + stiff_upper_body",
+        "upper_bob_px": "number",
+        "knee_bend_and_heel_lift": "string",
+        "background_or_camera_sync": "string — pan / zoom-out while walking"
+      },
+      "funny_body_physics": {
+        "waist_fold_deg": "number (e.g. 25 forward bend)",
+        "rubber_spine_side_tilt_deg": "number (e.g. 30-40 sideways lean)",
+        "elastic_neck_crane_deg": "number (e.g. 35 backward kid look-up)",
+        "pose_transition_style": "string — tween vs 1-frame snap",
+        "entrance_exit_fx": "string — smoke poof / drop-in"
+      },
+      "hand_sprite_library": ["rest", "point", "spread_5_finger", "fist", "hand_on_chest", "hand_on_chin", "gasp_over_mouth", "prop_grip"]
+    },
+    "4_lip_sync_and_mouth_map": {
+      "phoneme_shapes": ["neutral", "M_B_P", "A_AA", "E_EE", "O_OH", "U_OO", "F_V", "scream"],
+      "idle_mouth_signature": "string — closed tight vs peeking buck-tooth / gap grin",
+      "teeth_and_tongue_rules": "string — when upper teeth & tongue appear",
+      "facial_hair_clearance": "string — mustache lift / clip behavior on open vowels"
+    },
+    "5_eye_brow_and_silent_character_reactions": {
+      "speaker_eyes": {
+        "tracking_targets": ["listener_face", "roasted_body_part", "side_eye_camera", "look_up_35deg"],
+        "blink_cadence_sec": "string",
+        "lid_states": ["normal", "half_lid_judge", "wide_saucer_pinpoint"],
+        "overlay_fx": ["pink_rage_glow", "red_pinprick_pupils"]
+      },
+      "brow_rig": "string — vertical shift + asymmetric single-brow lift + inner pinch",
+      "silent_other_character_behavior": {
+        "eye_movement": "string — darting glance to camera / awkward stare at absurd body part",
+        "micro_reactions": ["blinks", "brow_twitch", "neck_tilt", "chin_hold", "chest_clutch"]
+      }
+    },
+    "6_camera_framing_and_inserts": {
+      "shot_sequence_pattern": "string — Wide -> Two-Shot -> Reaction CU -> Tight Body-Part Insert",
+      "comedy_insert_crops": ["belly_on_stick_legs", "single_shoe_step", "elf_shoes", "nostril_cu"],
+      "punch_in_zoom_scale": "string",
+      "impact_fx": "string — camera shake / rapid cuts"
+    },
+    "7_audio_voice_and_sfx": {
+      "voice_archetypes": ["sassy_mom", "hyper_kid", "deep_bass_giant", "raspy_old_cop"],
+      "delivery_pacing_wpm": "string",
+      "sfx_triggers": ["whoosh_pose_snap", "boing_neck_crane", "record_scratch", "vine_boom_roast"],
+      "bgm_style": "string"
+    },
+    "8_environment_and_props": {
+      "situations": [
+        {
+          "situation_tag": "string — e.g. hospital_delivery, beauty_salon_makeover, principal_office, bus_stop_argument, devil_underworld",
+          "set_name": "string",
+          "layout_zones": "string — left/center/right furniture placement & walkable floor Y",
+          "palette_wall_floor_sky": "string — dominant background hexes/mood",
+          "signature_props": ["array of props defining this situation"],
+          "occlusion_layers": ["desk_front_over_legs", "sofa_behind_characters", "salon_chair"],
+          "ambient_motion": "string — clouds, clock hands, hanging lamps, traffic, fire glow"
+        }
+      ],
+      "ground_plane_rule": "string — flat walkable floor Y + shadow contact",
+      "held_props": ["phone", "gun", "laptop", "scythe", "globe", "ultrasound_probe", "hair_dryer"]
+    }
+  }
+}
